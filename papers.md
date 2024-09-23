@@ -10,3 +10,4 @@
 [Recurrent Neural Network Language Models Always Learn English-Like Relative Clause Attachment](https://arxiv.org/pdf/2005.00165) \
 
 ## LLM Papers
+[GePpeTto Carves Italian into a Language Model](https://arxiv.org/pdf/2004.14253) \

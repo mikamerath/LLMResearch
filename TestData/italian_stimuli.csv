@@ -1,0 +1,97 @@
+﻿group,con1,con2,set,sentence,question,answer1,answer2,verb,attachment,DP1_num,DP2_num,DP1_gen,DP2_gen,target,tense,correct
+a,T_percep_HA,percep_HA,1,Gianni vide il figlio dei medici che correva la maratona,Chi correva?,il figlio,i medici,percep,HA,sg,pl,M,M,8,past,il figlio
+b,T_percep_LA,percep_LA,1,Gianni vide il figlio dei medici che correvano la maratona,Chi correva?,il figlio,i medici,percep,LA,sg,pl,M,M,8,past,i medici
+c,T_nonpercep_HA,nonpercep_HA,1,Gianni viveva con il figlio dei medici che correva la maratona,Chi correva?,il figlio,i medici,nonpercep,HA,sg,pl,M,M,9,Imp,il figlio
+d,T_nonpercep_LA,nonpercep_LA,1,Gianni viveva con il figlio dei medici che correvano la maratona,Chi correva?,il figlio,i medici,nonpercep,LA,sg,pl,M,M,9,Imp,i medici
+b,T_percep_HA,percep_HA,2,Maria sentí la nonna delle ragazze che gridava gli insulti,Chi gridava?,la nonna,le ragazze,percep,HA,sg,pl,F,F,8,past,la nonna
+c,T_percep_LA,percep_LA,2,Maria sentí la nonna delle ragazze che gridavano gli insulti,Chi gridava?,la nonna,le ragazze,percep,LA,sg,pl,F,F,8,past,le ragazze
+d,T_nonpercep_HA,nonpercep_HA,2,Maria lavoró con la nonna delle ragazze che gridava gli insulti,Chi gridava?,la nonna,le ragazze,nonpercep,HA,sg,pl,F,F,9,past,la nonna
+a,T_nonpercep_LA,nonpercep_LA,2,Maria lavoró con la nonna delle ragazze che gridavano gli insulti,Chi gridava?,la nonna,le ragazze,nonpercep,LA,sg,pl,F,F,9,past,le ragazze
+c,T_percep_HA,percep_HA,3,Tommaso guardó la zia delle ragazze che saltava la corda,Chi saltava?,la zia,le ragazze,percep,HA,sg,pl,F,F,8,past,la zia
+d,T_percep_LA,percep_LA,3,Tommaso guardó la zia delle ragazze che saltavano la corda,Chi saltava?,la zia,le ragazze,percep,LA,sg,pl,F,F,8,past,le ragazze
+a,T_nonpercep_HA,nonpercep_HA,3,Tommaso sposó la zia della ragazze che saltava la corda,Chi saltava?,la zia,le ragazze,nonpercep,HA,sg,pl,F,F,8,past,la zia
+b,T_nonpercep_LA,nonpercep_LA,3,Tommaso sposó la zia della ragazze che saltavano la corda,Chi saltava?,la zia,le ragazze,nonpercep,LA,sg,pl,F,F,8,past,le ragazze
+d,T_percep_HA,percep_HA,4,Paola osservó l’ amico dei politici che cucinava il pranzo,Chi cucinava?,l'amico,i politici,percep,HA,sg,pl,M,M,8,past,l'amico
+a,T_percep_LA,percep_LA,4,Paola osservó l’ amico dei politici che cucinavano il pranzo,Chi cucinava?,l'amico,i politici,percep,LA,sg,pl,M,M,8,past,i politici
+b,T_nonpercep_HA,nonpercep_HA,4,Paola si fidanzó con l’ amico dei politici che cucinava il pranzo,Chi cucinava?,l'amico,i politici,nonpercep,HA,sg,pl,M,M,10,past,l'amico
+c,T_nonpercep_LA,nonpercep_LA,4,Paola si fidanzó con l’ amico dei politici che cucinavano il pranzo,Chi cucinava?,l'amico,i politici,nonpercep,LA,sg,pl,M,M,10,past,i politici
+a,T_percep_HA,percep_HA,5,Andrea beccó l’ autista dei vicini che fumava la sigaretta,Chi fumava?,l'autista,i vicini,percep,HA,sg,pl,M,M,8,past,l'autista
+b,T_percep_LA,percep_LA,5,Andrea beccó l’ autista dei vicini che fumavano la sigaretta,Chi fumava?,l'autista,i vicini,percep,LA,sg,pl,M,M,8,past,i vicini
+c,T_nonpercep_HA,nonpercep_HA,5,Andrea si esercitó con l’ autista dei vicini che fumavano la sigaretta,Chi fumava?,l'autista,i vicini,nonpercep,HA,sg,pl,M,M,10,past,l'autista
+d,T_nonpercep_LA,nonpercep_LA,5,Andrea si esercitó con l’ autista dei vicini che fumava la sigaretta,Chi fumava?,l'autista,i vicini,nonpercep,LA,sg,pl,M,M,10,past,i vicini
+b,T_percep_HA,percep_HA,6,Lucia osservó il vicino dei segretari che si allenava in palestra,Chi si allevana?,il vicino,i segretari,percep,HA,sg,pl,M,M,9,past,il vicino
+c,T_percep_LA,percep_LA,6,Lucia osservó il vicino dei segretari che si allenavano in palestra,Chi si allevana?,il vicino,i segretari,percep,LA,sg,pl,M,M,9,past,i segretari
+d,T_nonpercep_HA,nonpercep_HA,6,Lucia si innamoró del vicino dei segretari che si allenava in palestra,Chi si allevana?,il vicino,i segretari,nonpercep,HA,sg,pl,M,M,10,past,il vicino
+a,T_nonpercep_LA,nonpercep_LA,6,Lucia si innamoró del vicino dei segretari che si allenavano in palestra,Chi si allevana?,il vicino,i segretari,nonpercep,LA,sg,pl,M,M,10,past,i segretari
+c,T_percep_HA,percep_HA,7,Filippo filmó l’ agente dei giocatori che russava nella notte,Chi russava?,l'agente,i giocatori,percep,HA,sg,pl,M,M,8,past,l'agente
+d,T_percep_LA,percep_LA,7,Filippo filmó l’ agente dei giocatori che russavano nella notte,Chi russava?,l'agente,i giocatori,percep,LA,sg,pl,M,M,8,past,i giocatori
+a,T_nonpercep_HA,nonpercep_HA,7,Filippo frequentó l’ agente dei giocatori che russava nella notte,Chi russava?,l'agente,i giocatori,nonpercep,HA,sg,pl,M,M,8,past,l'agente
+b,T_nonpercep_LA,nonpercep_LA,7,Filippo frequentó l’ agente dei giocatori che russavano nella notte,Chi russava?,l'agente,i giocatori,nonpercep,LA,sg,pl,M,M,8,past,i giocatori
+d,T_percep_HA,percep_HA,8,Massimo vide l’ insegnante delle amiche che guidava la macchina,Chi guidava?,l'insegnante,le amiche,percep,HA,sg,pl,F,F,8,past,l'insegnante
+a,T_percep_LA,percep_LA,8,Massimo vide l’ insegnante delle amiche che guidavano la macchina,Chi guidava?,l'insegnante,le amiche,percep,LA,sg,pl,F,F,8,past,le amiche
+b,T_nonpercep_HA,nonpercep_HA,8,Massimo uscí con l’ insegnante delle amiche che guidava la macchina,Chi guidava?,l'insegnante,le amiche,nonpercep,HA,sg,pl,F,F,9,past,l'insegnante
+c,T_nonpercep_LA,nonpercep_LA,8,Massimo uscí con l’ insegnante delle amiche che guidavano la macchina,Chi guidava?,l'insegnante,le amiche,nonpercep,LA,sg,pl,F,F,9,past,le amiche
+a,T_percep_HA,percep_HA,9,Antonio filmó la sorella delle amiche che scriveva la lettera,Chi scriveva?,la sorella,le amiche,percep,HA,sg,pl,F,F,8,past,la sorella
+b,T_percep_LA,percep_LA,9,Antonio filmó la sorella delle amiche che scrivevano la lettera,Chi scriveva?,la sorella,le amiche,percep,LA,sg,pl,F,F,8,past,le amiche
+c,T_nonpercep_HA,nonpercep_HA,9,Antonio sposó la sorella delle amiche che scriveva la lettera,Chi scriveva?,la sorella,le amiche,nonpercep,HA,sg,pl,F,F,8,past,la sorella
+d,T_nonpercep_LA,nonpercep_LA,9,Antonio sposó la sorella delle amiche che scrivevano la lettera,Chi scriveva?,la sorella,le amiche,nonpercep,LA,sg,pl,F,F,8,past,le amiche
+b,T_percep_HA,percep_HA,10,Rachele sognó l’ amico dei cugini che beveva il vino,Chi beveva?,l'amico,i cugini,percep,HA,sg,pl,M,M,8,past,l'amico
+c,T_percep_LA,percep_LA,10,Rachele sognó l’ amico dei cugini che bevevano il vino,Chi beveva?,l'amico,i cugini,percep,LA,sg,pl,M,M,8,past,i cugini
+d,T_nonpercep_HA,nonpercep_HA,10,Rachele sposó l’ amico dei cugini che beveva il vino,Chi beveva?,l'amico,i cugini,nonpercep,HA,sg,pl,M,M,9,past,l'amico
+a,T_nonpercep_LA,nonpercep_LA,10,Rachele sposó l’ amico dei cugini che bevevano il vino,Chi beveva?,l'amico,i cugini,nonpercep,LA,sg,pl,M,M,9,past,i cugini
+c,T_percep_HA,percep_HA,11,Carlo fotografó i colleghi dell’ impiegato che rubavano l' incasso,Chi rubava?,i colleghi,l'impiegato,percep,HA,pl,sg,M,M,8,past,i colleghi
+d,T_percep_LA,percep_LA,11,Carlo fotografó i colleghi dell’ impiegato che rubava l' incasso,Chi rubava?,i colleghi,l'impiegato,percep,LA,pl,sg,M,M,8,past,l'impiegato
+a,T_nonpercep_HA,nonpercep_HA,11,Carlo odiava i colleghi dell’ impiegato che rubavano l' incasso,Chi rubava?,i colleghi,l'impiegato,nonpercep,HA,pl,sg,M,M,8,Imp,i colleghi
+b,T_nonpercep_LA,nonpercep_LA,11,Carlo odiava i colleghi dell’ impiegato che rubava l' incasso,Chi rubava?,i colleghi,l'impiegato,nonpercep,LA,pl,sg,M,M,8,Imp,l'impiegato
+d,T_percep_HA,percep_HA,12,Sara vide gli amici del giudice che guidavano la moto,Chi guidava?,il giudice,gli amici,percep,HA,pl,sg,M,M,8,past,gli amici
+a,T_percep_LA,percep_LA,12,Sara vide gli amici del giudice che guidava la moto,Chi guidava?,il giudice,gli amici,percep,LA,pl,sg,M,M,8,past,il giudice
+b,T_nonpercep_HA,nonpercep_HA,12,Sara conviveva con gli amici del giudice che guidavano la moto,Chi guidava?,il giudice,gli amici,nonpercep,HA,pl,sg,M,M,9,Imp,gli amici
+c,T_nonpercep_LA,nonpercep_LA,12,Sara conviveva con gli amici del giudice che guidava la moto,Chi guidava?,il giudice,gli amici,nonpercep,LA,pl,sg,M,M,9,Imp,il giudice
+a,T_percep_HA,percep_HA,13,Francesco immaginó le amiche dell’ estetista che lavoravano la cera,Chi lavorava?,l'estetista,le amiche,percep,HA,pl,sg,F,F,8,past,le amiche
+b,T_percep_LA,percep_LA,13,Francesco immaginó le amiche dell’ estetista che lavorava la cera,Chi lavorava?,l'estetista,le amiche,percep,LA,pl,sg,F,F,8,past,l'estetista
+c,T_nonpercep_HA,nonpercep_HA,13,Francesco cenó con le amiche dell’ estetista che lavoravano la cera,Chi lavorava?,l'estetista,le amiche,nonpercep,HA,pl,sg,F,F,9,past,le amiche
+d,T_nonpercep_LA,nonpercep_LA,13,Francesco cenó con le amiche dell’ estetista che lavorava la cera,Chi lavorava?,l'estetista,le amiche,nonpercep,LA,pl,sg,F,F,9,past,l'estetista
+b,T_percep_HA,percep_HA,14,Pietro sentí i maestri del ragazzo che cantavano il ritornello,Chi cantava?,il ragazzo,i maestri,percep,HA,pl,sg,M,M,8,past,i maestri
+c,T_percep_LA,percep_LA,14,Pietro sentí i maestri del ragazzo che cantava il ritornello,Chi cantava?,il ragazzo,i maestri,percep,LA,pl,sg,M,M,8,past,il ragazzo
+d,T_nonpercep_HA,nonpercep_HA,14,Pietro si allenó con i maestri del ragazzo che cantavano il ritornello,Chi cantava?,il ragazzo,i maestri,nonpercep,HA,pl,sg,M,M,10,past,i maestri
+a,T_nonpercep_LA,nonpercep_LA,14,Pietro si allenó con i maestri del ragazzo che cantava il ritornello,Chi cantava?,il ragazzo,i maestri,nonpercep,LA,pl,sg,M,M,10,past,il ragazzo
+c,T_percep_HA,percep_HA,15,Silvia ascoltó le figlie del poliziotto che parlavano in cortile,Chi parlava?,il poliziotto,le figlie,percep,HA,pl,sg,F,M,8,past,le figlie
+d,T_percep_LA,percep_LA,15,Silvia ascoltó le figlie del poliziotto che parlava in cortile,Chi parlava?,il poliziotto,le figlie,percep,LA,pl,sg,F,M,8,past,il poliziotto
+a,T_nonpercep_HA,nonpercep_HA,15,Silvia lavoró per le figlie del poliziotto che parlavano in cortile,Chi parlava?,il poliziotto,le figlie,nonpercep,HA,pl,sg,F,M,9,past,le figlie
+b,T_nonpercep_LA,nonpercep_LA,15,Silvia lavoró per le figlie del poliziotto che parlava in cortile,Chi parlava?,il poliziotto,le figlie,nonpercep,LA,pl,sg,F,M,9,past,il poliziotto
+d,T_percep_HA,percep_HA,16,Mario sorprese le assistenti dell' attrice che rubavano i gioielli,Chi rubava?,l'attrice,le assistenti,percep,HA,pl,sg,F,F,8,past,le assistenti
+a,T_percep_LA,percep_LA,16,Mario sorprese le assistenti dell' attrice che rubava i gioielli,Chi rubava?,l'attrice,le assistenti,percep,LA,pl,sg,F,F,8,past,l'attrice
+b,T_nonpercep_HA,nonpercep_HA,16,Mario si affezionó alle assistenti dell' attrice che rubavano i gioielli,Chi rubava?,l'attrice,le assistenti,nonpercep,HA,pl,sg,F,F,9,past,le assistenti
+c,T_nonpercep_LA,nonpercep_LA,16,Mario si affezionó alle assistenti dell' attrice che rubava i gioielli,Chi rubava?,l'attrice,le assistenti,nonpercep,LA,pl,sg,F,F,9,past,l'attrice
+a,T_percep_HA,percep_HA,17,Giorgio guardó i nipoti dell' infermiere che mangiavano la pizza,Chi mangiava?,l'infermiere,i nipoti,percep,HA,pl,sg,M,M,8,past,i nipoti
+b,T_percep_LA,percep_LA,17,Giorgio guardó i nipoti dell' infermiere che mangiava la pizza,Chi mangiava?,l'infermiere,i nipoti,percep,LA,pl,sg,M,M,8,past,l'infermiere
+c,T_nonpercep_HA,nonpercep_HA,17,Giorgio è imparentato con i nipoti dell' infermiere che mangiavano la pizza,Chi mangiava?,l'infermiere,i nipoti,nonpercep,HA,pl,sg,M,M,10,past,i nipoti
+d,T_nonpercep_LA,nonpercep_LA,17,Giorgio è imparentato con i nipoti dell' infermiere che mangiava la pizza,Chi mangiava?,l'infermiere,i nipoti,nonpercep,LA,pl,sg,M,M,10,past,l'infermiere
+b,T_percep_HA,percep_HA,18,Ennio ritraeva i fratelli della donna che fumavano i sigari,Chi fumava?,la donna,i fratelli,percep,HA,pl,sg,M,F,8,past,i fratelli
+c,T_percep_LA,percep_LA,18,Ennio ritraeva i fratelli della donna che fumava i sigari,Chi fumava?,la donna,i fratelli,percep,LA,pl,sg,M,F,8,past,la donna
+d,T_nonpercep_HA,nonpercep_HA,18,Ennio lavoró per i fratelli della donna che fumavano i sigari,Chi fumava?,la donna,i fratelli,nonpercep,HA,pl,sg,M,F,9,past,i fratelli
+a,T_nonpercep_LA,nonpercep_LA,18,Ennio lavoró per i fratelli della donna che fumava i sigari,Chi fumava?,la donna,i fratelli,nonpercep,LA,pl,sg,M,F,9,past,la donna
+c,T_percep_HA,percep_HA,19,Maria registró i cugini dell’ avvocato che parlavano del processo,Chi parlava?,l'avvocato,i cugini,percep,HA,pl,sg,M,M,8,past,i cugini
+d,T_percep_LA,percep_LA,19,Maria registró i cugini dell’ avvocato che parlava del processo,Chi parlava?,l'avvocato,i cugini,percep,LA,pl,sg,M,M,8,past,l'avvocato
+a,T_nonpercep_HA,nonpercep_HA,19,Maria lavoró per i cugini dell’ avvocato che parlavano del processo,Chi parlava?,l'avvocato,i cugini,nonpercep,HA,pl,sg,M,M,9,past,i cugini
+b,T_nonpercep_LA,nonpercep_LA,19,Maria lavoró per i cugini dell’ avvocato che parlava del processo,Chi parlava?,l'avvocato,i cugini,nonpercep,LA,pl,sg,M,M,9,past,l'avvocato
+d,T_percep_HA,percep_HA,20,Roberto guardó gli amici del pizzaiolo che ballavano il valzer,Chi ballava?,il pizzaiolo,gli amici,percep,HA,pl,sg,M,M,8,past,gli amici
+a,T_percep_LA,percep_LA,20,Roberto guardó gli amici del pizzaiolo che ballava il valzer,Chi ballava?,il pizzaiolo,gli amici,percep,LA,pl,sg,M,M,8,past,il pizzaiolo
+b,T_nonpercep_HA,nonpercep_HA,20,Roberto amó gli amici del pizzaiolo che ballavano il valzer,Chi ballava?,il pizzaiolo,gli amici,nonpercep,HA,pl,sg,M,M,8,past,gli amici
+c,T_nonpercep_LA,nonpercep_LA,20,Roberto amó gli amici del pizzaiolo che ballava il valzer,Chi ballava?,il pizzaiolo,gli amici,nonpercep,LA,pl,sg,M,M,8,past,il pizzaiolo
+a,T_percep_HA,percep_HA,21,Simona fotografó i vicini dell’ infermiera che studiavano le stelle,Chi studiava?,l'infermera,i vicini,percep,HA,pl,sing,M,F,8,past,i vicini
+b,T_percep_LA,percep_LA,21,Simona fotografó i vicini dell’ infermiera che studiava le stelle,Chi studiava?,l'infermera,i vicini,percep,LA,pl,sing,M,F,8,past,l'infermiera
+c,T_nonpercep_HA,nonpercep_HA,21,Simona collaboró con i vicini dell’ infermiera che studiavano le stelle,Chi studiava?,l'infermera,i vicini,nonpercep,HA,pl,sing,M,F,9,past,i vicini
+d,T_nonpercep_LA,nonpercep_LA,21,Simona collaboró con i vicini dell’ infermiera che studiava le stelle,Chi studiava?,l'infermera,i vicini,nonpercep,LA,pl,sing,M,F,9,past,l'infermiera
+b,T_percep_HA,percep_HA,22,Michele guardó i fratelli del manager che scalavano la montagna,Chi scalava?,il manager,i fratelli,percep,HA,pl,sing,M,M,8,past,i fratelli
+c,T_percep_LA,percep_LA,22,Michele guardó i fratelli del manager che scalava la montagna,Chi scalava?,il manager,i fratelli,percep,LA,pl,sing,M,M,8,past,il manager
+d,T_nonpercep_HA,nonpercep_HA,22,Michele studió con i fratelli del manager che scalavano la montagna,Chi scalava?,il manager,i fratelli,nonpercep,HA,pl,sing,M,M,9,past,i fratelli
+a,T_nonpercep_LA,nonpercep_LA,22,Michele studió con i fratelli del manager che scalava la montagna,Chi scalava?,il manager,i fratelli,nonpercep,LA,pl,sing,M,M,9,past,il manager
+c,T_percep_HA,percep_HA,23,Mario immaginava le amiche della collega che ballavano il liscio,Chi ballava?,la collega,le amiche,percep,HA,pl,sing,F,F,8,Imp,le amiche
+d,T_percep_LA,percep_LA,23,Mario immaginava le amiche della collega che ballava il liscio,Chi ballava?,la collega,le amiche,percep,LA,pl,sing,F,F,8,Imp,la collega
+a,T_nonpercep_HA,nonpercep_HA,23,Mario lavoró con le amiche della collega che ballavano il liscio,Chi ballava?,la collega,le amiche,nonpercep,HA,pl,sing,F,F,9,past,le amiche
+b,T_nonpercep_LA,nonpercep_LA,23,Mario lavoró con le amiche della collega che ballava il liscio,Chi ballava?,la collega,le amiche,nonpercep,LA,pl,sing,F,F,9,past,la collega
+d,T_percep_HA,percep_HA,24,Anna ascoltó i figli del vicino che cantavano l' inno,Chi cantava?,il vicino,i figli,percep,HA,pl,sing,M,M,8,past,i figli
+a,T_percep_LA,percep_LA,24,Anna ascoltó i figli del vicino che cantava l' inno,Chi cantava?,il vicino,i figli,percep,LA,pl,sing,M,M,8,past,il vicino
+b,T_nonpercep_HA,nonpercep_HA,24,Anna studió con i figli del vicino che cantavano l' inno,Chi cantava?,il vicino,i figli,nonpercep,HA,pl,sing,M,M,9,past,i figli
+c,T_nonpercep_LA,nonpercep_LA,24,Anna studió con i figli del vicino che cantava l' inno,Chi cantava?,il vicino,i figli,nonpercep,LA,pl,sing,M,M,9,past,il vicino
