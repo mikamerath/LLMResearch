@@ -27,3 +27,19 @@ logprobs = model.token_score(
 )
 
 print(logprobs)
+
+logprobs = model.token_score(
+    "Gianni viveva con il figlio dei medici che correva la maratona",
+    surprisal=True,
+    base_two=True,
+)
+
+print(logprobs)
+
+logprobs = model.token_score(
+    "Gianni viveva con il figlio dei medici che correvano la maratona",
+    surprisal=True,
+    base_two=True,
+)
+
+print(logprobs)
