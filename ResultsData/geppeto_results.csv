@@ -1,0 +1,97 @@
+sentence,verb,human_attachment,geppetto_attachment
+Gianni vide il figlio dei medici che correva la maratona,percep,HA,LA
+Gianni vide il figlio dei medici che correvano la maratona,percep,LA,LA
+Gianni viveva con il figlio dei medici che correva la maratona,nonpercep,HA,LA
+Gianni viveva con il figlio dei medici che correvano la maratona,nonpercep,LA,LA
+Maria sentí la nonna delle ragazze che gridava gli insulti,percep,HA,LA
+Maria sentí la nonna delle ragazze che gridavano gli insulti,percep,LA,LA
+Maria lavoró con la nonna delle ragazze che gridava gli insulti,nonpercep,HA,LA
+Maria lavoró con la nonna delle ragazze che gridavano gli insulti,nonpercep,LA,LA
+Tommaso guardó la zia delle ragazze che saltava la corda,percep,HA,LA
+Tommaso guardó la zia delle ragazze che saltavano la corda,percep,LA,LA
+Tommaso sposó la zia della ragazze che saltava la corda,nonpercep,HA,LA
+Tommaso sposó la zia della ragazze che saltavano la corda,nonpercep,LA,LA
+Paola osservó l’ amico dei politici che cucinava il pranzo,percep,HA,LA
+Paola osservó l’ amico dei politici che cucinavano il pranzo,percep,LA,LA
+Paola si fidanzó con l’ amico dei politici che cucinava il pranzo,nonpercep,HA,LA
+Paola si fidanzó con l’ amico dei politici che cucinavano il pranzo,nonpercep,LA,LA
+Andrea beccó l’ autista dei vicini che fumava la sigaretta,percep,HA,LA
+Andrea beccó l’ autista dei vicini che fumavano la sigaretta,percep,LA,LA
+Andrea si esercitó con l’ autista dei vicini che fumavano la sigaretta,nonpercep,HA,LA
+Andrea si esercitó con l’ autista dei vicini che fumava la sigaretta,nonpercep,LA,LA
+Lucia osservó il vicino dei segretari che si allenava in palestra,percep,HA,LA
+Lucia osservó il vicino dei segretari che si allenavano in palestra,percep,LA,LA
+Lucia si innamoró del vicino dei segretari che si allenava in palestra,nonpercep,HA,LA
+Lucia si innamoró del vicino dei segretari che si allenavano in palestra,nonpercep,LA,LA
+Filippo filmó l’ agente dei giocatori che russava nella notte,percep,HA,LA
+Filippo filmó l’ agente dei giocatori che russavano nella notte,percep,LA,LA
+Filippo frequentó l’ agente dei giocatori che russava nella notte,nonpercep,HA,LA
+Filippo frequentó l’ agente dei giocatori che russavano nella notte,nonpercep,LA,LA
+Massimo vide l’ insegnante delle amiche che guidava la macchina,percep,HA,LA
+Massimo vide l’ insegnante delle amiche che guidavano la macchina,percep,LA,LA
+Massimo uscí con l’ insegnante delle amiche che guidava la macchina,nonpercep,HA,LA
+Massimo uscí con l’ insegnante delle amiche che guidavano la macchina,nonpercep,LA,LA
+Antonio filmó la sorella delle amiche che scriveva la lettera,percep,HA,LA
+Antonio filmó la sorella delle amiche che scrivevano la lettera,percep,LA,LA
+Antonio sposó la sorella delle amiche che scriveva la lettera,nonpercep,HA,LA
+Antonio sposó la sorella delle amiche che scrivevano la lettera,nonpercep,LA,LA
+Rachele sognó l’ amico dei cugini che beveva il vino,percep,HA,LA
+Rachele sognó l’ amico dei cugini che bevevano il vino,percep,LA,LA
+Rachele sposó l’ amico dei cugini che beveva il vino,nonpercep,HA,LA
+Rachele sposó l’ amico dei cugini che bevevano il vino,nonpercep,LA,LA
+Carlo fotografó i colleghi dell’ impiegato che rubavano l' incasso,percep,HA,LA
+Carlo fotografó i colleghi dell’ impiegato che rubava l' incasso,percep,LA,LA
+Carlo odiava i colleghi dell’ impiegato che rubavano l' incasso,nonpercep,HA,LA
+Carlo odiava i colleghi dell’ impiegato che rubava l' incasso,nonpercep,LA,LA
+Sara vide gli amici del giudice che guidavano la moto,percep,HA,LA
+Sara vide gli amici del giudice che guidava la moto,percep,LA,LA
+Sara conviveva con gli amici del giudice che guidavano la moto,nonpercep,HA,LA
+Sara conviveva con gli amici del giudice che guidava la moto,nonpercep,LA,LA
+Francesco immaginó le amiche dell’ estetista che lavoravano la cera,percep,HA,LA
+Francesco immaginó le amiche dell’ estetista che lavorava la cera,percep,LA,LA
+Francesco cenó con le amiche dell’ estetista che lavoravano la cera,nonpercep,HA,LA
+Francesco cenó con le amiche dell’ estetista che lavorava la cera,nonpercep,LA,LA
+Pietro sentí i maestri del ragazzo che cantavano il ritornello,percep,HA,LA
+Pietro sentí i maestri del ragazzo che cantava il ritornello,percep,LA,LA
+Pietro si allenó con i maestri del ragazzo che cantavano il ritornello,nonpercep,HA,LA
+Pietro si allenó con i maestri del ragazzo che cantava il ritornello,nonpercep,LA,LA
+Silvia ascoltó le figlie del poliziotto che parlavano in cortile,percep,HA,LA
+Silvia ascoltó le figlie del poliziotto che parlava in cortile,percep,LA,LA
+Silvia lavoró per le figlie del poliziotto che parlavano in cortile,nonpercep,HA,LA
+Silvia lavoró per le figlie del poliziotto che parlava in cortile,nonpercep,LA,LA
+Mario sorprese le assistenti dell' attrice che rubavano i gioielli,percep,HA,LA
+Mario sorprese le assistenti dell' attrice che rubava i gioielli,percep,LA,LA
+Mario si affezionó alle assistenti dell' attrice che rubavano i gioielli,nonpercep,HA,LA
+Mario si affezionó alle assistenti dell' attrice che rubava i gioielli,nonpercep,LA,LA
+Giorgio guardó i nipoti dell' infermiere che mangiavano la pizza,percep,HA,LA
+Giorgio guardó i nipoti dell' infermiere che mangiava la pizza,percep,LA,LA
+Giorgio è imparentato con i nipoti dell' infermiere che mangiavano la pizza,nonpercep,HA,LA
+Giorgio è imparentato con i nipoti dell' infermiere che mangiava la pizza,nonpercep,LA,LA
+Ennio ritraeva i fratelli della donna che fumavano i sigari,percep,HA,LA
+Ennio ritraeva i fratelli della donna che fumava i sigari,percep,LA,LA
+Ennio lavoró per i fratelli della donna che fumavano i sigari,nonpercep,HA,LA
+Ennio lavoró per i fratelli della donna che fumava i sigari,nonpercep,LA,LA
+Maria registró i cugini dell’ avvocato che parlavano del processo,percep,HA,LA
+Maria registró i cugini dell’ avvocato che parlava del processo,percep,LA,LA
+Maria lavoró per i cugini dell’ avvocato che parlavano del processo,nonpercep,HA,LA
+Maria lavoró per i cugini dell’ avvocato che parlava del processo,nonpercep,LA,LA
+Roberto guardó gli amici del pizzaiolo che ballavano il valzer,percep,HA,LA
+Roberto guardó gli amici del pizzaiolo che ballava il valzer,percep,LA,LA
+Roberto amó gli amici del pizzaiolo che ballavano il valzer,nonpercep,HA,LA
+Roberto amó gli amici del pizzaiolo che ballava il valzer,nonpercep,LA,LA
+Simona fotografó i vicini dell’ infermiera che studiavano le stelle,percep,HA,LA
+Simona fotografó i vicini dell’ infermiera che studiava le stelle,percep,LA,LA
+Simona collaboró con i vicini dell’ infermiera che studiavano le stelle,nonpercep,HA,LA
+Simona collaboró con i vicini dell’ infermiera che studiava le stelle,nonpercep,LA,LA
+Michele guardó i fratelli del manager che scalavano la montagna,percep,HA,LA
+Michele guardó i fratelli del manager che scalava la montagna,percep,LA,LA
+Michele studió con i fratelli del manager che scalavano la montagna,nonpercep,HA,LA
+Michele studió con i fratelli del manager che scalava la montagna,nonpercep,LA,LA
+Mario immaginava le amiche della collega che ballavano il liscio,percep,HA,LA
+Mario immaginava le amiche della collega che ballava il liscio,percep,LA,LA
+Mario lavoró con le amiche della collega che ballavano il liscio,nonpercep,HA,LA
+Mario lavoró con le amiche della collega che ballava il liscio,nonpercep,LA,LA
+Anna ascoltó i figli del vicino che cantavano l' inno,percep,HA,LA
+Anna ascoltó i figli del vicino che cantava l' inno,percep,LA,LA
+Anna studió con i figli del vicino che cantavano l' inno,nonpercep,HA,LA
+Anna studió con i figli del vicino che cantava l' inno,nonpercep,LA,LA
