@@ -29,6 +29,21 @@ def run_tests():
         axis=1,
     )
 
+    surprisals = []
+    rows = results.iterrows()
+    for (i, row1), (j, row2) in zip(rows, rows):
+        if row1["surprisal"] > row2["surprisal"]:
+            if "vano" in row1["sentence"]:
+                surprisals += ["HA"] * 2
+            else:
+                surprisals += ["LA"] * 2
+        else:
+            if "vano" in row1["sentence"]:
+                surprisals += ["LA"] * 2
+            else:
+                surprisals += ["HA"] * 2
+
+    results["llm_surprisal"] = surprisals
     results.to_csv("../ResultsData/geppetto_results.csv", index=False)
 
 
