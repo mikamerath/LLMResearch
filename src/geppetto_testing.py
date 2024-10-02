@@ -22,26 +22,27 @@ def run_tests():
 
     results = italian_stimuli.copy(deep=True)
     results = results.rename({"attachment": "human_attachment"}, axis=1)
-    results["geppetto_attachment"] = italian_stimuli.apply(
-        lambda x: (
-            "LA"
-            if model.token_score(x["sentence"], surprisal=True, base_two=True)
-            else "HA"
+    results["surprisal"] = italian_stimuli.apply(
+        lambda x: get_attachment_surprisals(
+            model.token_score(x["sentence"], surprisal=True, base_two=True)
         ),
         axis=1,
     )
 
-    results.to_csv("../ResultsData/geppeto_results.csv", index=False)
+    results.to_csv("../ResultsData/geppetto_results.csv", index=False)
 
 
 # Returns True if va has a higher surprisal and False if vano has a higher surprisal
-def compare_surprisals(logprobs):
+def get_attachment_surprisals(logprobs):
+    # print(logprobs)
+    found_che = False
     for i, prob in enumerate(logprobs[0]):
-        if prob[0] == "va":
-            if prob[1] > logprobs[0][i][1]:
-                return True
-            else:
-                return False
+        if prob[0] == "che":
+            found_che = True
+        if "va" in prob[0] and found_che:
+            return prob[1]
+        elif "vano" in prob[0] and found_che:
+            return prob[1]
 
 
 if __name__ == "__main__":
