@@ -1,9 +1,30 @@
 from minicons import scorer
+from matplotlib import pyplot as plt
 import torch
 import numpy as np
 import pandas as pd
-
 from transformers import AutoModelForCausalLM, AutoTokenizer
+
+
+def main():
+    plot_names = [
+        "Perceptual Verb\nSurprisals",
+        "Perceptual Verb Surprisals\nfor Human HA",
+        "Perceptual Surpfirsals\nfor Human LA",
+        "Nonperceptual Verb\nSurprisals",
+        "Nonperceptual Surprisals\nfor Human HA",
+        "Nonperceptual Surprisals\nfor Human LA",
+    ]
+
+    model_names = [
+        "LorenzoDeMattei/GePpeTto",
+        "m-polignano-uniba/bert_uncased_L-12_H-768_A-12_italian_alb3rt0",
+        "gsarti/it5-base",
+    ]
+
+    results = run_tests()
+    results = split_results(results)
+    plot_surprisals(results, plot_names)
 
 
 def run_tests():
@@ -45,6 +66,41 @@ def run_tests():
 
     results["llm_surprisal"] = surprisals
     results.to_csv("../ResultsData/geppetto_results.csv", index=False)
+    return results
+
+
+def split_results(df):
+    perceptual_df = df[df["verb"] == "percep"]
+    perceptual_ha_df = perceptual_df[perceptual_df["human_attachment"] == "HA"]
+    perceptual_la_df = perceptual_df[perceptual_df["human_attachment"] == "LA"]
+    nonperceptual_df = df[df["verb"] == "nonpercep"]
+    nonperceptual_ha_df = nonperceptual_df[nonperceptual_df["human_attachment"] == "HA"]
+    nonperceptual_la_df = nonperceptual_df[nonperceptual_df["human_attachment"] == "LA"]
+
+    return [
+        perceptual_df,
+        perceptual_ha_df,
+        perceptual_la_df,
+        nonperceptual_df,
+        nonperceptual_ha_df,
+        nonperceptual_la_df,
+    ]
+
+
+def plot_surprisals(dfs, plot_titles):
+    row = 0
+    col = 0
+    fig, ax = plt.subplots(nrows=2, ncols=3, figsize=(10, 10))
+    for df, plot_name in zip(dfs, plot_titles):
+        surprisals = df["surprisal"].tolist()
+        ax[row, col].set_title(plot_name)
+        ax[row, col].boxplot(surprisals)
+        col += 1
+        if col == 3:
+            col = 0
+            row += 1
+    plt.tight_layout()
+    plt.show()
 
 
 # Returns True if va has a higher surprisal and False if vano has a higher surprisal
@@ -61,4 +117,4 @@ def get_attachment_surprisals(logprobs):
 
 
 if __name__ == "__main__":
-    run_tests()
+    main()
