@@ -77,6 +77,15 @@ def get_model_name(full_model_name):
         return full_model_name.split("/", 1)[1]
 
 
+# Order of the returned list is:
+# 0. All perceptual verb sentence rows
+# 1. Perceptual verb sentence rows with HA
+# 2. Perceptual verb sentence rows with LA
+# 3. All nonperceptual verb sentence rows
+# 4. Nonperceptual verb sentence rows with HA
+# 5. Nonperceptual verb sentence rows with LA
+
+
 def split_results(df):
     perceptual_df = df[df["verb"] == "percep"]
     perceptual_ha_df = perceptual_df[perceptual_df["human_attachment"] == "HA"]
@@ -100,6 +109,7 @@ def plot_surprisals(dfs, plot_titles, model_name):
     col = 0
     fig, ax = plt.subplots(nrows=2, ncols=3, figsize=(10, 10))
     for df, plot_name in zip(dfs, plot_titles):
+        fig.suptitle(model_name)
         surprisals = df["surprisal"].tolist()
         # The surprisals for xlm-mlm-17 have nans, should investigate this
         surprisals = [x for x in surprisals if str(x) != "nan"]
