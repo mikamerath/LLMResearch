@@ -10,7 +10,7 @@ def main():
     plot_names = [
         "Perceptual Verb\nSurprisals",
         "Perceptual Verb Surprisals\nfor Human HA",
-        "Perceptual Surpfirsals\nfor Human LA",
+        "Perceptual Surprisals\nfor Human LA",
         "Nonperceptual Verb\nSurprisals",
         "Nonperceptual Surprisals\nfor Human HA",
         "Nonperceptual Surprisals\nfor Human LA",
@@ -19,23 +19,23 @@ def main():
     model_names = [
         "LorenzoDeMattei/GePpeTto",
         "m-polignano-uniba/bert_uncased_L-12_H-768_A-12_italian_alb3rt0",
-        "gsarti/it5-base",
+        # # "gsarti/it5-base",
+        "bert-base-multilingual-cased",
+        "xlm-roberta-large",
+        "FacebookAI/xlm-mlm-17-1280",
     ]
 
-    results = run_tests()
-    results = split_results(results)
-    plot_surprisals(results, plot_names)
+    for model_name in model_names:
+        results = run_tests(model_name)
+        results = split_results(results)
+        plot_surprisals(results, plot_names, model_name)
 
 
-def run_tests():
-    geppetto = AutoModelForCausalLM.from_pretrained(
-        "LorenzoDeMattei/GePpeTto", return_dict=True
-    )
-    geppetto_tokenizer = AutoTokenizer.from_pretrained(
-        "LorenzoDeMattei/GePpeTto", use_fast=True
-    )
+def run_tests(model_name):
+    llm_model = AutoModelForCausalLM.from_pretrained(model_name, return_dict=True)
+    llm_model_tokenizer = AutoTokenizer.from_pretrained(model_name, use_fast=True)
     model = scorer.IncrementalLMScorer(
-        geppetto, tokenizer=geppetto_tokenizer, device="cpu"
+        llm_model, tokenizer=llm_model_tokenizer, device="cpu"
     )
 
     italian_stimuli = pd.read_csv("../TestData/italian_stimuli.csv")
@@ -64,9 +64,17 @@ def run_tests():
             else:
                 surprisals += ["HA"] * 2
 
+    results_model_name = get_model_name(model_name)
     results["llm_surprisal"] = surprisals
-    results.to_csv("../ResultsData/geppetto_results.csv", index=False)
+    results.to_csv(f"../ResultsData/{results_model_name}_results.csv", index=False)
     return results
+
+
+def get_model_name(full_model_name):
+    if "/" not in full_model_name:
+        return full_model_name
+    else:
+        return full_model_name.split("/", 1)[1]
 
 
 def split_results(df):
@@ -87,12 +95,14 @@ def split_results(df):
     ]
 
 
-def plot_surprisals(dfs, plot_titles):
+def plot_surprisals(dfs, plot_titles, model_name):
     row = 0
     col = 0
     fig, ax = plt.subplots(nrows=2, ncols=3, figsize=(10, 10))
     for df, plot_name in zip(dfs, plot_titles):
         surprisals = df["surprisal"].tolist()
+        # The surprisals for xlm-mlm-17 have nans, should investigate this
+        surprisals = [x for x in surprisals if str(x) != "nan"]
         ax[row, col].set_title(plot_name)
         ax[row, col].boxplot(surprisals)
         col += 1
