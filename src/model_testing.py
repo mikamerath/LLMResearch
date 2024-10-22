@@ -86,7 +86,6 @@ def get_model_name(full_model_name):
 
 
 def split_results(df):
-    print(df.head())
     perceptual_df = df[df["verb"] == "percep"]
     nonperceptual_df = df[df["verb"] == "nonpercep"]
     perceptual_la_df = perceptual_df[perceptual_df["human_attachment"] == "LA"]
