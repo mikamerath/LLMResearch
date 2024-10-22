@@ -28,7 +28,6 @@ def main():
     for model_name in model_names:
         results = run_tests(model_name)
         results = split_results(results)
-        plot_surprisals(results, plot_names, model_name)
 
 
 def run_tests(model_name):
@@ -79,48 +78,30 @@ def get_model_name(full_model_name):
 
 # Order of the returned list is:
 # 0. All perceptual verb sentence rows
-# 1. Perceptual verb sentence rows with HA
+# 1. All nonperceptual verb sentence rows
 # 2. Perceptual verb sentence rows with LA
-# 3. All nonperceptual verb sentence rows
-# 4. Nonperceptual verb sentence rows with HA
-# 5. Nonperceptual verb sentence rows with LA
+# 3. Perceptual verb sentence rows with HA
+# 4. Nonperceptual verb sentence rows with LA
+# 5. Nonperceptual verb sentence rows with HA
 
 
 def split_results(df):
+    print(df.head())
     perceptual_df = df[df["verb"] == "percep"]
-    perceptual_ha_df = perceptual_df[perceptual_df["human_attachment"] == "HA"]
-    perceptual_la_df = perceptual_df[perceptual_df["human_attachment"] == "LA"]
     nonperceptual_df = df[df["verb"] == "nonpercep"]
-    nonperceptual_ha_df = nonperceptual_df[nonperceptual_df["human_attachment"] == "HA"]
+    perceptual_la_df = perceptual_df[perceptual_df["human_attachment"] == "LA"]
+    perceptual_ha_df = perceptual_df[perceptual_df["human_attachment"] == "HA"]
     nonperceptual_la_df = nonperceptual_df[nonperceptual_df["human_attachment"] == "LA"]
+    nonperceptual_ha_df = nonperceptual_df[nonperceptual_df["human_attachment"] == "HA"]
 
     return [
         perceptual_df,
-        perceptual_ha_df,
-        perceptual_la_df,
         nonperceptual_df,
-        nonperceptual_ha_df,
+        perceptual_la_df,
+        perceptual_ha_df,
         nonperceptual_la_df,
+        nonperceptual_ha_df,
     ]
-
-
-def plot_surprisals(dfs, plot_titles, model_name):
-    row = 0
-    col = 0
-    fig, ax = plt.subplots(nrows=2, ncols=3, figsize=(10, 10))
-    for df, plot_name in zip(dfs, plot_titles):
-        fig.suptitle(model_name)
-        surprisals = df["surprisal"].tolist()
-        # The surprisals for xlm-mlm-17 have nans, should investigate this
-        surprisals = [x for x in surprisals if str(x) != "nan"]
-        ax[row, col].set_title(plot_name)
-        ax[row, col].boxplot(surprisals)
-        col += 1
-        if col == 3:
-            col = 0
-            row += 1
-    plt.tight_layout()
-    plt.show()
 
 
 # Returns True if va has a higher surprisal and False if vano has a higher surprisal
