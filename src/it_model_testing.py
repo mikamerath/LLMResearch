@@ -7,15 +7,6 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 
 def main():
-    plot_names = [
-        "Perceptual Verb\nSurprisals",
-        "Perceptual Verb Surprisals\nfor Human HA",
-        "Perceptual Surprisals\nfor Human LA",
-        "Nonperceptual Verb\nSurprisals",
-        "Nonperceptual Surprisals\nfor Human HA",
-        "Nonperceptual Surprisals\nfor Human LA",
-    ]
-
     model_names = [
         "LorenzoDeMattei/GePpeTto",
         "m-polignano-uniba/bert_uncased_L-12_H-768_A-12_italian_alb3rt0",
@@ -26,19 +17,19 @@ def main():
     ]
 
     for model_name in model_names:
-        results = run_tests(model_name)
+        results = run_tests(model_name, "../TestData/italian_stimuli.csv")
         results = split_results(results)
 
 
-def run_tests(model_name):
+def run_tests(model_name, model_stimuli):
     llm_model = AutoModelForCausalLM.from_pretrained(model_name, return_dict=True)
     llm_model_tokenizer = AutoTokenizer.from_pretrained(model_name, use_fast=True)
     model = scorer.IncrementalLMScorer(
         llm_model, tokenizer=llm_model_tokenizer, device="cpu"
     )
 
-    italian_stimuli = pd.read_csv("../TestData/italian_stimuli.csv")
-    italian_stimuli = italian_stimuli[["sentence", "verb", "attachment"]]
+    italian_stimuli = pd.read_csv(model_stimuli)
+    italian_stimuli = italian_stimuli[["group", "sentence", "verb", "attachment"]]
 
     results = italian_stimuli.copy(deep=True)
     results = results.rename({"attachment": "human_attachment"}, axis=1)

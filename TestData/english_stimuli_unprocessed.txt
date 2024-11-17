@@ -1,0 +1,120 @@
+sentence,clause,attachment
+Jim saw the son of the doctor (that was) having dinner, RC, HA	55.5/75
+	b.	The picture of the son of the doctor (that was) having dinner is old.	16.6/71.4
+	c.	Jim shares the house with the son of the doctor (that was) having dinner.	16.6/12.5
+	d.	The car of the son of the doctor (that was) having dinner is old.	28.5/14.2
+
+2.	a.	Kelly heard the grandma of the girl (that was) screaming.	14.2/71.4
+	b.	The sound of the grandma of the girl (that was) screaming is annoying.	22.2/50
+	c.	Kelly works with the grandma of the girl (that was) screaming.	16.6/0
+	d.	The comb of the grandma of the girl (that was) screaming is black.	0/12.5
+
+3.	a.	John heard the teacher of the boy (that was) singing.	16.6/75
+	b.	The film of the teacher of the boy (that was) singing is of low quality.	28.5/14.2
+	c.	John runs with the teacher of the boy (that was) singing.	0/25
+	d.	The jacket of the teacher of the boy (that was) singing is red.	0/0
+
+4.	a.	The writer watched the aunt of the girl (that was) jumping.	16.6/71.4
+	b.	The drawing of the aunt of the girl (that was) jumping is pretty.	16.6/12.5
+	c.	The writer is married to the aunt of the girl (that was) jumping.	0/28.5
+	d.	The house of the aunt of the girl (that was) jumping is pretty.	11.1/0
+
+5.	a.	Mary listened to the daughter of the policeman (that was) talking.	55.5/50
+	b.	The recording of the daughter of the policeman (that was) talking is funny.	33.3/57.1
+	c.	Mary is employed by the daughter of policeman (that was) talking.	0/12.5
+	d.	The dog of the daughter of the policeman (that was) talking is funny.	42.8/0
+
+6.	a.	Mark observed the friend of the politician (that was) cooking.	42.8/28.5
+	b.	The scene of the friend of the politician (that was) cooking is long.	33.3/62.5
+	c.	Mark is engaged to the friend of politician (that was) cooking.	16.6/14.2
+	d.	The boat of the friend of the politician (that was) cooking is long.	16.6/0
+
+7.	a.	Jane caught the maid of the actress (that was) stealing.	50/87.5
+	b.	The sight of the maid of the actress (that was) stealing is horrible.	42.8/100
+	c.	Jane trains with the maid of the actress (that was) stealing.	11.1/25
+	d.	The scarf of the maid of the actress (that was) stealing is horrible.	33.3/14.2
+
+8.	a.	The lawyer caught the chauffeur of the neighbour (that was) swimming.	16.6/71.4
+	b.	The video of the chauffeur of the neighbour (that was) swimming is boring.	0/62.5
+	c.	The lawyer exercises with the chauffeur of neighbour (that was) swimming.	14.2/28.5
+	d.	The dog of the chauffeur of the neighbour (that was) swimming is smelly.	66.6/12.5
+
+9.	a.	David observed the son of the maid (that was) exercising.	44.4/62.5
+	b.	The footage of the son of the maid (that was) exercising is missing.	33.3/71.4
+	c.	Mary is divorced from the son of the maid (that was) exercising.	16.6/12.5
+	d.	The wallet of the son of the maid (that was) exercising is missing.	57.1/14.2
+
+10.	a.	Alan observed the nephew of the nurse (that was) eating.	28.5/42.8
+	b.	The image of the nephew of the nurse that eating is amusing.	77.7/75
+	c.	Alan relates to the nephew of the nurse that eating.	33.3/14.2
+	d.	The life of the nephew of the nurse (that was) eating is amusing.	16.6/25
+
+11.	a.	Peter photographed the co-worker of the butcher (that was) running.	33.3/25
+	b.	The sound of the co-worker of the butcher (that was) running is disturbing.	57.1/85.7
+	c.	Peter trains with the co-worker of the butcher (that was) running.	44.4/0
+	d.	The moustache of the co-worker of the butcher (that was) running is disturbing.	50/14.2
+
+12.	a.	Kate looked at the friend of the judge (that was) driving.	50/57.1
+	b.	The recollection of the friend of the judge (that was) driving is fuzzy.	33.3/25
+	c.	Kate is engaged to the friend of the judge (that was) driving.	14.2/14.2
+	d.	The hair of the friend of the judge (that was) driving is fuzzy.	44.4/25
+
+13.	a.	Lily imagined the friend of the flower girl (that was) working.	22.2/62.5
+	b.	The noise of the friend of the flower girl (that was) working is unbearable.	16.6/71.4
+	c.	Lily parties with the friend of the flower girl (that was) working.	0/12.5
+	d.	The toothache of the friend of the flower girl (that was) working is unbearable.	14.2/28.5
+
+14.	a.	Rachel dreamt of the friend of the brother (that was) drinking.	14.2/14.2
+	b.	The scene of the friend of the brother (that was) drinking is sad.	55.5/37.5
+	c.	Rachel is married to the friend of the brother (that was) drinking.	16.6/14.2
+	d.	The office of the friend of the brother (that was) drinking messy.	16.6/12.5
+
+15.	a.	David drew the grandson of the woman (that was) smoking.	0/12.5
+	b.	The depiction of the grandson of the woman (that was) smoking is ugly.	14.2/42.8
+	c.	David is employed by the grandson of woman (that was) smoking.	11.1/0
+	d.	The watch of the grandson of the woman (that was) smoking is ugly.	16.6/0
+
+16.	a.	Phillip filmed the agent of the player (that was) snoring.	66.6/71.4
+	b.	The sound of the agent of the player (that was) snoring is terrible.	66.6/50
+	c.	Phillip hangs out with the agent of the player (that was) snoring.	42.8/42.8
+	d.	The t-shirt of the agent of the player (that was) snoring is terrible.	33.3/12.5
+
+17.	a.	The fireman recorded the cousin of the lawyer (that was) whistling.	55.5/75
+	b.	The portrayal of the cousin of the lawyer (that was) whistling is lovely.	50/57.1
+	c.	The fireman is employed by the cousin of the lawyer (that was) whistling.	33.3/87.5
+	d.	The smile of the cousin of the lawyer (that was) whistling is lovely.	14.2/28.5
+
+18.	a.	Bob glanced at the friend of the shoemaker (that was) dancing.	42.8/28.5
+	b.	The energy of the friend of the shoemaker (that was) dancing is amazing.	44.4/37.5
+	c.	Bob is engaged to the friend of the shoemaker (that was) dancing.	50/14.2
+	d.	The pool of the friend of the shoemaker (that was) dancing is amazing.	0/12.5
+
+19.	a.	Sally photographed the stepson of the nurse (that was) studying.	33.3/62.5
+	b.	The idea of the stepson of the nurse (that was) studying is surprising.	28.5/71.4
+	c.	Sally collaborates with the stepson of the nurse (that was) studying.	55.5/12.5
+	d.	The advice of the stepson of the nurse (that was) studying is surprising.	50/14.2
+
+20.	a.	The singer watched the brother of the CEO (that was) bleeding.	50/85.7
+	b.	The memory of the brother of the CEO (that was) bleeding is uncomfortable.	16.6/37.5
+	c.	The singer studies with the brother of the CEO (that was) bleeding.	42.8/14.2
+	d.	The couch of the brother of the CEO (that was) bleeding is uncomfortable.	44.4/25
+
+21.	a.	The policeman filmed the friend of the sister (that was) sewing.	55.5/50
+	b.	The vision of the friend of the sister (that was) sewing is boring.	33.3/57.1
+	c.	The policeman is married to the friend of the sister (that was) sewing.	0/25
+	d.	The work of the friend of the sister (that was) sewing is boring.	42.8/14.2
+
+22.	a.	The architect imagined the sister of the colleague (that was) dancing.	28.5/42.8
+	b.	The sight of the sister of the colleague (that was) dancing is extraordinary.	66.6/75
+	c.	The architect is divorced from the sister of the colleague (that was) dancing.	16.6/28.5
+	d.	The mansion of the sister of the colleague (that was) dancing is extraordinary.	0/25
+
+23.	a.	David saw the teacher of the friend (that was) driving.	0/50
+	b.	The film of the teacher of the friend (that was) driving is disturbing.	14.2/42.8
+	c.	David parties with the teacher of the friend (that was) driving.	33.3/37.5
+	d.	The book of the teacher of the friend (that was) driving is disturbing.	16.6/28.5
+
+24.	a.	The neighbour listened to the son of the doorman (that was) singing.	33.3/71.4
+	b.	The video of the son of the doorman (that was) singing is awful.	33.3/75
+	c.	The neighbour attends university with the son of the doorman (that was) singing.	28.5/28.5
+	d.	The car of the son of the doorman (that was) singing is ugly.	44.4/0

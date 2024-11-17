@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy import stats
 
-from model_testing import split_results
+from it_model_testing import split_results
 
 import os
 
