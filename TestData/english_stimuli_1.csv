@@ -1,0 +1,97 @@
+set,group,verb,sentence,clause,human_attachment
+1,a,percep,Jim saw the son of the doctors that was having dinner.,RC,HA
+1,a,percep,Jim saw the son of the doctors that were having dinner.,RC,LA
+1,b,nonpercep,Jim shares the house with the son of the doctors that was having dinner.,RC,HA
+1,b,nonpercep,Jim shares the house with the son of the doctors that were having dinner.,RC,LA
+1,a,percep,Kelly heard the grandma of the girls that was screaming.,RC,HA
+2,a,percep,Kelly heard the grandma of the girls that were screaming.,SC,LA
+1,c,nonpercep,Kelly works with the grandma of the girl that was screaming.,RC,HA
+2,c,nonpercep,Kelly works with the grandma of the girl that were screaming.,SC,LA
+1,a,percep,John heard the teacher of the boys that was singing.,RC,HA
+2,a,percep,John heard the teacher of the boys that were singing.,SC,LA
+1,c,nonpercep,John runs with the teacher of the boys that was singing.,RC,HA
+2,c,nonpercep,John runs with the teacher of the boys that were singing.,SC,LA
+1,a,percep,The writer watched the aunt of the girls that was jumping.,RC,HA
+2,a,percep,The writer watched the aunt of the girls that were jumping.,SC,LA
+1,c,nonpercep,The writer is married to the aunt of the girls that was jumping.,RC,HA
+2,c,nonpercep,The writer is married to the aunt of the girls that were jumping.,SC,LA
+1,a,percep,Mary listened to the daughter of the policemen that was talking.,RC,HA
+2,a,percep,Mary listened to the daughter of the policemen that were talking.,SC,LA
+1,c,nonpercep,Mary is employed by the daughter of policemen that was talking.,RC,HA
+2,c,nonpercep,Mary is employed by the daughter of policemen that were talking.,SC,LA
+1,a,percep,Mark observed the friend of the politicians that was cooking.,RC,HA
+2,a,percep,Mark observed the friend of the politicians that were cooking.,SC,LA
+1,c,nonpercep,Mark is engaged to the friend of politicians that was cooking.,RC,HA
+2,c,nonpercep,Mark is engaged to the friend of politicians that were cooking.,SC,LA
+1,a,percep,Jane caught the maid of the actresses that was stealing.,RC,HA
+2,a,percep,Jane caught the maid of the actresses that were stealing.,SC,LA
+1,c,nonpercep,Jane trains with the maid of the actresses that was stealing.,RC,HA
+2,c,nonpercep,Jane trains with the maid of the actresses that were stealing.,SC,LA
+1,a,percep,The lawyer caught the chauffeur of the neighbors that was swimming.,RC,HA
+2,a,percep,The lawyer caught the chauffeur of the neighbors that were swimming.,SC,LA
+1,c,nonpercep,The lawyer exercises with the chauffeur of neighbors that was swimming.,RC,HA
+2,c,nonpercep,The lawyer exercises with the chauffeur of neighbors that were swimming.,SC,LA
+1,a,percep,David observed the son of the maids that was exercising.,RC,HA
+2,a,percep,David observed the son of the maids that were exercising.,SC,LA
+1,c,nonpercep,David is divorced from the son of the maids that was exercising.,RC,HA
+2,c,nonpercep,David is divorced from the son of the maids that were exercising.,SC,LA
+1,a,percep,Alan observed the nephew of the nurses that was eating.,RC,HA
+2,a,percep,Alan observed the nephew of the nurses that were eating.,SC,LA
+1,c,nonpercep,Alan relates to the nephew of the nurses that was eating.,RC,HA
+2,c,nonpercep,Alan relates to the nephew of the nurses that were eating.,SC,LA
+1,a,percep,Peter photographed the co-worker of the butchers that was running.,RC,HA
+2,a,percep,Peter photographed the co-worker of the butchers that were running.,SC,LA
+1,c,nonpercep,Peter trains with the co-worker of the butchers that was running.,RC,HA
+2,c,nonpercep,Peter trains with the co-worker of the butchers that were running.,SC,LA
+1,a,percep,Kate looked at the friend of the judges that was driving.,RC,HA
+2,a,percep,Kate looked at the friend of the judges that were driving.,SC,LA
+1,c,nonpercep,Kate is engaged to the friend of the judges that was driving.,RC,HA
+2,c,nonpercep,Kate is engaged to the friend of the judges that were driving.,SC,LA
+1,a,percep,Lily imagined the friend of the flower girls that was working.,RC,HA
+2,a,percep,Lily imagined the friend of the flower girls that were working.,SC,LA
+1,c,nonpercep,Lily parties with the friend of the flower girls that was working.,RC,HA
+2,c,nonpercep,Lily parties with the friend of the flower girls that were working.,SC,LA
+1,a,percep,Rachel dreamt of the friend of the brothers that was drinking.,RC,HA
+2,a,percep,Rachel dreamt of the friend of the brothers that were drinking.,SC,LA
+1,c,nonpercep,Rachel is married to the friend of the brothers that was drinking.,RC,HA
+2,c,nonpercep,Rachel is married to the friend of the brothers that were drinking.,SC,LA
+1,a,percep,David drew the grandson of the women that was smoking.,RC,HA
+2,a,percep,David drew the grandson of the women that were smoking.,SC,LA
+1,c,nonpercep,David is employed by the grandson of women that was smoking.,RC,HA
+2,c,nonpercep,David is employed by the grandson of women that were smoking.,SC,LA
+1,a,percep,Phillip filmed the agent of the players that was snoring.,RC,HA
+2,a,percep,Phillip filmed the agent of the players that were snoring.,SC,LA
+1,c,nonpercep,Phillip hangs out with the agent of the players that was snoring.,RC,HA
+2,c,nonpercep,Phillip hangs out with the agent of the players that were snoring.,SC,LA
+1,a,percep,The fireman recorded the cousin of the lawyers that was whistling.,RC,HA
+2,a,percep,The fireman recorded the cousin of the lawyers that were whistling.,SC,LA
+1,c,nonpercep,The fireman is employed by the cousin of the lawyers that was whistling.,RC,HA
+2,c,nonpercep,The fireman is employed by the cousin of the lawyers that were whistling.,SC,LA
+1,a,percep,Bob glanced at the friend of the shoemakers that was dancing.,RC,HA
+2,a,percep,Bob glanced at the friend of the shoemakers that were dancing.,SC,LA
+1,c,nonpercep,Bob is engaged to the friend of the shoemakers that was dancing.,RC,HA
+2,c,nonpercep,Bob is engaged to the friend of the shoemakers that were dancing.,SC,LA
+1,a,percep,Sally photographed the stepson of the nurses that was studying.,RC,HA
+2,a,percep,Sally photographed the stepson of the nurses that were studying.,SC,LA
+1,c,nonpercep,Sally collaborates with the stepson of the nurses that was studying.,RC,HA
+2,c,nonpercep,Sally collaborates with the stepson of the nurses that were studying.,SC,LA
+1,a,percep,The singer watched the brother of the CEOs that was bleeding.,RC,HA
+2,a,percep,The singer watched the brother of the CEOs that were bleeding.,SC,LA
+1,c,nonpercep,The singer studies with the brother of the CEOs that was bleeding.,RC,HA
+2,c,nonpercep,The singer studies with the brother of the CEOs that were bleeding.,SC,LA
+1,a,percep,The policeman filmed the friend of the sisters that was sewing.,RC,HA
+2,a,percep,The policeman filmed the friend of the sisters that were sewing.,SC,LA
+1,c,nonpercep,The policeman is married to the friend of the sisters that was sewing.,RC,HA
+2,c,nonpercep,The policeman is married to the friend of the sisters that were sewing.,SC,LA
+1,a,percep,The architect imagined the sister of the colleagues that was dancing.,RC,HA
+2,a,percep,The architect imagined the sister of the colleagues that were dancing.,SC,LA
+1,c,nonpercep,The architect is divorced from the sister of the colleagues that was dancing.,RC,HA
+2,c,nonpercep,The architect is divorced from the sister of the colleagues that were dancing.,SC,LA
+1,a,percep,David saw the teacher of the friends that was driving.,RC,HA
+2,a,percep,David saw the teacher of the friends that were driving.,SC,LA
+1,c,nonpercep,David parties with the teacher of the friends that was driving.,RC,HA
+2,c,nonpercep,David parties with the teacher of the friends that were driving.,SC,LA
+1,a,percep,The neighbor listened to the son of the doormen that was singing.,RC,HA
+2,a,percep,The neighbor listened to the son of the doormen that were singing.,SC,LA
+1,c,nonpercep,The neighbor attends university with the son of the doormen that was singing.,RC,HA
+2,c,nonpercep,The neighbor attends university with the son of the doormen that were singing.,SC,LA

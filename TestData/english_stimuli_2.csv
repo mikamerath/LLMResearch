@@ -6,7 +6,7 @@ experiment,group,sentence,clause,human_attachment
 1,c,Jim shares the house with the son of the doctor that was having dinner.,RC,LA
 2,c,Jim shares the house with the son of the doctor having dinner.,SC,LA
 1,d,The car of the son of the doctor that was having dinner is old.,RC,LA
-2,d,The car of the son of the doctor having dinner is old.,SC,LA
+2,d,The car of the son of the doctor that were having dinner is old.,SC,LA
 1,a,Kelly heard the grandma of the girl that was screaming.,RC,LA
 2,a,Kelly heard the grandma of the girl screaming.,SC,HA
 1,b,The sound of the grandma of the girl that was screaming is annoying.,RC,LA

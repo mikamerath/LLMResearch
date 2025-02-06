@@ -11,7 +11,7 @@ def main():
     ]
 
     for model_name in model_names:
-        results = run_tests(model_name, "../TestData/italian_stimuli.csv")
+        results = run_tests(model_name, "../TestData/english_stimuli_1.csv")
         results = split_results(results)
 
 
@@ -22,12 +22,11 @@ def run_tests(model_name, model_stimuli):
         llm_model, tokenizer=llm_model_tokenizer, device="cpu"
     )
 
-    italian_stimuli = pd.read_csv(model_stimuli)
-    italian_stimuli = italian_stimuli[["sentence", "verb", "attachment"]]
+    english_stimuli = pd.read_csv(model_stimuli)
+    english_stimuli = english_stimuli[["sentence", "verb", "human_attachment", "set"]]
 
-    results = italian_stimuli.copy(deep=True)
-    results = results.rename({"attachment": "human_attachment"}, axis=1)
-    results["surprisal"] = italian_stimuli.apply(
+    results = english_stimuli.copy(deep=True)
+    results["surprisal"] = english_stimuli.apply(
         lambda x: get_attachment_surprisals(
             model.token_score(x["sentence"], surprisal=True, base_two=True)
         ),
@@ -49,8 +48,8 @@ def run_tests(model_name, model_stimuli):
                 surprisals += ["HA"] * 2
 
     results_model_name = get_model_name(model_name)
-    results["llm_surprisal"] = surprisals
-    results.to_csv(f"../ResultsData/{results_model_name}_results.csv", index=False)
+    results["llm_attachment"] = surprisals
+    results.to_csv(f"../ResultsDataEN/{results_model_name}_results.csv", index=False)
     return results
 
 
@@ -91,13 +90,10 @@ def split_results(df):
 # Returns True if va has a higher surprisal and False if vano has a higher surprisal
 def get_attachment_surprisals(logprobs):
     # print(logprobs)
-    found_che = False
     for i, prob in enumerate(logprobs[0]):
-        if prob[0] == "che":
-            found_che = True
-        if "va" in prob[0] and found_che:
+        if prob[0] == "was":
             return prob[1]
-        elif "vano" in prob[0] and found_che:
+        elif prob[0] == "were":
             return prob[1]
 
 

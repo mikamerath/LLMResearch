@@ -25,7 +25,7 @@ def main():
 
         plot_comparison_surprisals(
             all_split_results,
-            "Surprisal Values for Perceptual (P) and Nonperceptual (N) Verbs",
+            f"Surprisal Values for Perceptual (P) and Nonperceptual (N) Verbs\n for {file[:-12]} Model",
         )
     return 0
 
@@ -62,20 +62,12 @@ def plot_comparison_surprisals(all_dfs, plot_title):
     # HA_surprisals = [x for x in HA_surprisals if str(x) != "nan"]
     # LA_surprisals = [x for x in LA_surprisals if str(x) != "nan"]
 
-    combined_initial_positions = [0.25, 0.4]
-    split_initial_positions = [0.85, 1, 1.45, 1.6]
+    split_initial_positions = [0.5, 0.7, 1.45, 1.65]
 
-    combined_plot_positions = [
-        [pos] * len(combined[0]) for pos in combined_initial_positions
-    ]
     split_plot_positions = [
         [pos] * len(split_combined[0]) for pos in split_initial_positions
     ]
     fig, ax = plt.subplots()
-    ax.boxplot(combined, positions=combined_initial_positions)
-    plt.scatter(
-        x=combined_plot_positions, y=combined, facecolors="red", edgecolors="red", s=15
-    )
     ax.boxplot(split_combined, positions=split_initial_positions)
     plt.scatter(
         x=split_plot_positions,
@@ -86,8 +78,6 @@ def plot_comparison_surprisals(all_dfs, plot_title):
     )
     ax.set_xticklabels(
         [
-            "P",
-            "N",
             "P LA",
             "P HA",
             "N LA",
