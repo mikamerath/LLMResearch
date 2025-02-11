@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from scipy import stats
 
-from it_model_testing import split_results
+from en_model_testing import split_results, split_results_scs
 
 import os
 
@@ -18,15 +18,36 @@ import os
 
 
 def main():
-    for file in os.listdir("../ResultsData"):
-        data_df = pd.read_csv("../ResultsData/" + file)
+    # for file in os.listdir("../ResultsData"):
+    #     data_df = pd.read_csv("../ResultsData/" + file)
+    #     print(file)
+    #     all_split_results = split_results(data_df)
+
+    #     plot_comparison_surprisals(
+    #         all_split_results,
+    #         f"Surprisal Values for Perceptual (P) and Nonperceptual (N) Verbs\n for {file[:-12]} Model",
+    #     )
+
+    # for file in os.listdir("../ResultsDataEN"):
+    #     data_df = pd.read_csv("../ResultsDataEN/" + file)
+    #     print(file)
+    #     all_split_results = split_results(data_df)
+
+    #     plot_comparison_surprisals(
+    #         all_split_results,
+    #         f"English stimuli surprisal values for\n{file[:-12]} Model for English experiment 1",
+    #     )
+
+    for file in os.listdir("../ResultsDataEN2"):
+        data_df = pd.read_csv("../ResultsDataEN2/" + file)
         print(file)
-        all_split_results = split_results(data_df)
+        all_split_results = split_results_scs(data_df)
 
         plot_comparison_surprisals(
             all_split_results,
-            f"Surprisal Values for Perceptual (P) and Nonperceptual (N) Verbs\n for {file[:-12]} Model",
+            f"English stimuli surprisal values for\n{file[:-12]} Model for English experiment 2",
         )
+
     return 0
 
 
@@ -76,14 +97,35 @@ def plot_comparison_surprisals(all_dfs, plot_title):
         edgecolors="red",
         s=15,
     )
+    # Italian and English experiment 1 x label
+    # ax.set_xticklabels(
+    #     [
+    #         "P LA",
+    #         "P HA",
+    #         "N LA",
+    #         "N HA",
+    #     ]
+    # )
+
+    # Engish experiment 2 x label
     ax.set_xticklabels(
         [
-            "P LA",
-            "P HA",
-            "N LA",
-            "N HA",
+            "RC LA",
+            "RC HA",
+            "SC LA",
+            "SC HA",
         ]
     )
+
+    # Italian and English experiment 1 x label
+    # ax.set_xlabel(
+    #     "Perceptual (P) vs nonperceptual (N) verb sentences with either HA or LA"
+    # )
+
+    # English experiment 2 x label
+    ax.set_xlabel("RC vs SC sentences with either HA or LA")
+
+    ax.set_ylabel("Surprisal value for disambiguating verb (was/were)")
     ax.set_title(plot_title)
     plt.tight_layout()
     plt.show()

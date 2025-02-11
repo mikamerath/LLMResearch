@@ -1,97 +1,97 @@
 sentence,verb,human_attachment,set,surprisal,llm_attachment
 Jim saw the son of the doctors that was having dinner.,percep,HA,1,30.51645278930664,HA
-Jim saw the son of the doctors that were having dinner.,percep,LA,1,31.66425132751465,HA
-Jim shares the house with the son of the doctors that was having dinner.,nonpercep,HA,1,32.07589340209961,LA
-Jim shares the house with the son of the doctors that were having dinner.,nonpercep,LA,1,29.483516693115234,LA
+Jim saw the son of the doctors that were having dinner.,percep,LA,2,31.66425132751465,HA
+Jim shares the house with the son of the doctors that was having dinner.,nonpercep,HA,3,32.07589340209961,LA
+Jim shares the house with the son of the doctors that were having dinner.,nonpercep,LA,4,29.483516693115234,LA
 Kelly heard the grandma of the girls that was screaming.,percep,HA,1,24.384449005126953,LA
 Kelly heard the grandma of the girls that were screaming.,percep,LA,2,24.342859268188477,LA
-Kelly works with the grandma of the girl that was screaming.,nonpercep,HA,1,19.2099666595459,LA
-Kelly works with the grandma of the girl that were screaming.,nonpercep,LA,2,14.456616401672363,LA
+Kelly works with the grandma of the girl that was screaming.,nonpercep,HA,3,19.2099666595459,LA
+Kelly works with the grandma of the girl that were screaming.,nonpercep,LA,4,14.456616401672363,LA
 John heard the teacher of the boys that was singing.,percep,HA,1,24.000492095947266,LA
 John heard the teacher of the boys that were singing.,percep,LA,2,22.151260375976562,LA
-John runs with the teacher of the boys that was singing.,nonpercep,HA,1,25.19303321838379,LA
-John runs with the teacher of the boys that were singing.,nonpercep,LA,2,24.931560516357422,LA
+John runs with the teacher of the boys that was singing.,nonpercep,HA,3,25.19303321838379,LA
+John runs with the teacher of the boys that were singing.,nonpercep,LA,4,24.931560516357422,LA
 The writer watched the aunt of the girls that was jumping.,percep,HA,1,29.602306365966797,HA
 The writer watched the aunt of the girls that were jumping.,percep,LA,2,31.315366744995117,HA
-The writer is married to the aunt of the girls that was jumping.,nonpercep,HA,1,31.57626724243164,LA
-The writer is married to the aunt of the girls that were jumping.,nonpercep,LA,2,28.54798126220703,LA
+The writer is married to the aunt of the girls that was jumping.,nonpercep,HA,3,31.57626724243164,LA
+The writer is married to the aunt of the girls that were jumping.,nonpercep,LA,4,28.54798126220703,LA
 Mary listened to the daughter of the policemen that was talking.,percep,HA,1,29.299348831176758,LA
 Mary listened to the daughter of the policemen that were talking.,percep,LA,2,28.990184783935547,LA
-Mary is employed by the daughter of policemen that was talking.,nonpercep,HA,1,32.80430603027344,LA
-Mary is employed by the daughter of policemen that were talking.,nonpercep,LA,2,30.20071792602539,LA
+Mary is employed by the daughter of policemen that was talking.,nonpercep,HA,3,32.80430603027344,LA
+Mary is employed by the daughter of policemen that were talking.,nonpercep,LA,4,30.20071792602539,LA
 Mark observed the friend of the politicians that was cooking.,percep,HA,1,21.23642349243164,HA
 Mark observed the friend of the politicians that were cooking.,percep,LA,2,21.796390533447266,HA
-Mark is engaged to the friend of politicians that was cooking.,nonpercep,HA,1,28.337265014648438,LA
-Mark is engaged to the friend of politicians that were cooking.,nonpercep,LA,2,24.72732162475586,LA
+Mark is engaged to the friend of politicians that was cooking.,nonpercep,HA,3,28.337265014648438,LA
+Mark is engaged to the friend of politicians that were cooking.,nonpercep,LA,4,24.72732162475586,LA
 Jane caught the maid of the actresses that was stealing.,percep,HA,1,28.703115463256836,HA
 Jane caught the maid of the actresses that were stealing.,percep,LA,2,36.24808883666992,HA
-Jane trains with the maid of the actresses that was stealing.,nonpercep,HA,1,28.095600128173828,HA
-Jane trains with the maid of the actresses that were stealing.,nonpercep,LA,2,33.13398361206055,HA
+Jane trains with the maid of the actresses that was stealing.,nonpercep,HA,3,28.095600128173828,HA
+Jane trains with the maid of the actresses that were stealing.,nonpercep,LA,4,33.13398361206055,HA
 The lawyer caught the chauffeur of the neighbors that was swimming.,percep,HA,1,24.098644256591797,LA
 The lawyer caught the chauffeur of the neighbors that were swimming.,percep,LA,2,23.76538848876953,LA
-The lawyer exercises with the chauffeur of neighbors that was swimming.,nonpercep,HA,1,29.057546615600586,LA
-The lawyer exercises with the chauffeur of neighbors that were swimming.,nonpercep,LA,2,26.698314666748047,LA
+The lawyer exercises with the chauffeur of neighbors that was swimming.,nonpercep,HA,3,29.057546615600586,LA
+The lawyer exercises with the chauffeur of neighbors that were swimming.,nonpercep,LA,4,26.698314666748047,LA
 David observed the son of the maids that was exercising.,percep,HA,1,34.097801208496094,LA
 David observed the son of the maids that were exercising.,percep,LA,2,31.387104034423828,LA
-David is divorced from the son of the maids that was exercising.,nonpercep,HA,1,33.70697784423828,LA
-David is divorced from the son of the maids that were exercising.,nonpercep,LA,2,30.994855880737305,LA
+David is divorced from the son of the maids that was exercising.,nonpercep,HA,3,33.70697784423828,LA
+David is divorced from the son of the maids that were exercising.,nonpercep,LA,4,30.994855880737305,LA
 Alan observed the nephew of the nurses that was eating.,percep,HA,1,20.071699142456055,HA
 Alan observed the nephew of the nurses that were eating.,percep,LA,2,22.51738929748535,HA
-Alan relates to the nephew of the nurses that was eating.,nonpercep,HA,1,23.05674171447754,HA
-Alan relates to the nephew of the nurses that were eating.,nonpercep,LA,2,25.270051956176758,HA
+Alan relates to the nephew of the nurses that was eating.,nonpercep,HA,3,23.05674171447754,HA
+Alan relates to the nephew of the nurses that were eating.,nonpercep,LA,4,25.270051956176758,HA
 Peter photographed the co-worker of the butchers that was running.,percep,HA,1,27.893436431884766,LA
 Peter photographed the co-worker of the butchers that were running.,percep,LA,2,25.632396697998047,LA
-Peter trains with the co-worker of the butchers that was running.,nonpercep,HA,1,26.415599822998047,LA
-Peter trains with the co-worker of the butchers that were running.,nonpercep,LA,2,22.058027267456055,LA
+Peter trains with the co-worker of the butchers that was running.,nonpercep,HA,3,26.415599822998047,LA
+Peter trains with the co-worker of the butchers that were running.,nonpercep,LA,4,22.058027267456055,LA
 Kate looked at the friend of the judges that was driving.,percep,HA,1,25.03036117553711,LA
 Kate looked at the friend of the judges that were driving.,percep,LA,2,23.013282775878906,LA
-Kate is engaged to the friend of the judges that was driving.,nonpercep,HA,1,30.586462020874023,LA
-Kate is engaged to the friend of the judges that were driving.,nonpercep,LA,2,27.276824951171875,LA
+Kate is engaged to the friend of the judges that was driving.,nonpercep,HA,3,30.586462020874023,LA
+Kate is engaged to the friend of the judges that were driving.,nonpercep,LA,4,27.276824951171875,LA
 Lily imagined the friend of the flower girls that was working.,percep,HA,1,29.907001495361328,LA
 Lily imagined the friend of the flower girls that were working.,percep,LA,2,26.327741622924805,LA
-Lily parties with the friend of the flower girls that was working.,nonpercep,HA,1,23.442340850830078,LA
-Lily parties with the friend of the flower girls that were working.,nonpercep,LA,2,21.500381469726562,LA
+Lily parties with the friend of the flower girls that was working.,nonpercep,HA,3,23.442340850830078,LA
+Lily parties with the friend of the flower girls that were working.,nonpercep,LA,4,21.500381469726562,LA
 Rachel dreamt of the friend of the brothers that was drinking.,percep,HA,1,27.024599075317383,HA
 Rachel dreamt of the friend of the brothers that were drinking.,percep,LA,2,27.215242385864258,HA
-Rachel is married to the friend of the brothers that was drinking.,nonpercep,HA,1,27.875085830688477,LA
-Rachel is married to the friend of the brothers that were drinking.,nonpercep,LA,2,24.804399490356445,LA
+Rachel is married to the friend of the brothers that was drinking.,nonpercep,HA,3,27.875085830688477,LA
+Rachel is married to the friend of the brothers that were drinking.,nonpercep,LA,4,24.804399490356445,LA
 David drew the grandson of the women that was smoking.,percep,HA,1,27.214305877685547,LA
 David drew the grandson of the women that were smoking.,percep,LA,2,25.243816375732422,LA
-David is employed by the grandson of women that was smoking.,nonpercep,HA,1,24.167682647705078,LA
-David is employed by the grandson of women that were smoking.,nonpercep,LA,2,22.861225128173828,LA
+David is employed by the grandson of women that was smoking.,nonpercep,HA,3,24.167682647705078,LA
+David is employed by the grandson of women that were smoking.,nonpercep,LA,4,22.861225128173828,LA
 Phillip filmed the agent of the players that was snoring.,percep,HA,1,27.8671817779541,HA
 Phillip filmed the agent of the players that were snoring.,percep,LA,2,28.211694717407227,HA
-Phillip hangs out with the agent of the players that was snoring.,nonpercep,HA,1,27.921649932861328,LA
-Phillip hangs out with the agent of the players that were snoring.,nonpercep,LA,2,26.401844024658203,LA
+Phillip hangs out with the agent of the players that was snoring.,nonpercep,HA,3,27.921649932861328,LA
+Phillip hangs out with the agent of the players that were snoring.,nonpercep,LA,4,26.401844024658203,LA
 The fireman recorded the cousin of the lawyers that was whistling.,percep,HA,1,29.845596313476562,HA
 The fireman recorded the cousin of the lawyers that were whistling.,percep,LA,2,31.399276733398438,HA
-The fireman is employed by the cousin of the lawyers that was whistling.,nonpercep,HA,1,30.642793655395508,LA
-The fireman is employed by the cousin of the lawyers that were whistling.,nonpercep,LA,2,27.1409912109375,LA
+The fireman is employed by the cousin of the lawyers that was whistling.,nonpercep,HA,3,30.642793655395508,LA
+The fireman is employed by the cousin of the lawyers that were whistling.,nonpercep,LA,4,27.1409912109375,LA
 Bob glanced at the friend of the shoemakers that was dancing.,percep,HA,1,27.369049072265625,HA
 Bob glanced at the friend of the shoemakers that were dancing.,percep,LA,2,27.456377029418945,HA
-Bob is engaged to the friend of the shoemakers that was dancing.,nonpercep,HA,1,30.536436080932617,LA
-Bob is engaged to the friend of the shoemakers that were dancing.,nonpercep,LA,2,27.7366886138916,LA
+Bob is engaged to the friend of the shoemakers that was dancing.,nonpercep,HA,3,30.536436080932617,LA
+Bob is engaged to the friend of the shoemakers that were dancing.,nonpercep,LA,4,27.7366886138916,LA
 Sally photographed the stepson of the nurses that was studying.,percep,HA,1,24.80765724182129,HA
 Sally photographed the stepson of the nurses that were studying.,percep,LA,2,29.30885124206543,HA
-Sally collaborates with the stepson of the nurses that was studying.,nonpercep,HA,1,27.79746437072754,LA
-Sally collaborates with the stepson of the nurses that were studying.,nonpercep,LA,2,27.62160301208496,LA
+Sally collaborates with the stepson of the nurses that was studying.,nonpercep,HA,3,27.79746437072754,LA
+Sally collaborates with the stepson of the nurses that were studying.,nonpercep,LA,4,27.62160301208496,LA
 The singer watched the brother of the CEOs that was bleeding.,percep,HA,1,24.0971736907959,HA
 The singer watched the brother of the CEOs that were bleeding.,percep,LA,2,26.960847854614258,HA
-The singer studies with the brother of the CEOs that was bleeding.,nonpercep,HA,1,26.79642677307129,HA
-The singer studies with the brother of the CEOs that were bleeding.,nonpercep,LA,2,31.932857513427734,HA
+The singer studies with the brother of the CEOs that was bleeding.,nonpercep,HA,3,26.79642677307129,HA
+The singer studies with the brother of the CEOs that were bleeding.,nonpercep,LA,4,31.932857513427734,HA
 The policeman filmed the friend of the sisters that was sewing.,percep,HA,1,28.485177993774414,HA
 The policeman filmed the friend of the sisters that were sewing.,percep,LA,2,31.60515785217285,HA
-The policeman is married to the friend of the sisters that was sewing.,nonpercep,HA,1,28.763343811035156,HA
-The policeman is married to the friend of the sisters that were sewing.,nonpercep,LA,2,28.904878616333008,HA
+The policeman is married to the friend of the sisters that was sewing.,nonpercep,HA,3,28.763343811035156,HA
+The policeman is married to the friend of the sisters that were sewing.,nonpercep,LA,4,28.904878616333008,HA
 The architect imagined the sister of the colleagues that was dancing.,percep,HA,1,26.179471969604492,HA
 The architect imagined the sister of the colleagues that were dancing.,percep,LA,2,29.880826950073242,HA
-The architect is divorced from the sister of the colleagues that was dancing.,nonpercep,HA,1,25.57598304748535,HA
-The architect is divorced from the sister of the colleagues that were dancing.,nonpercep,LA,2,29.03297233581543,HA
+The architect is divorced from the sister of the colleagues that was dancing.,nonpercep,HA,3,25.57598304748535,HA
+The architect is divorced from the sister of the colleagues that were dancing.,nonpercep,LA,4,29.03297233581543,HA
 David saw the teacher of the friends that was driving.,percep,HA,1,23.17622184753418,LA
 David saw the teacher of the friends that were driving.,percep,LA,2,22.603288650512695,LA
-David parties with the teacher of the friends that was driving.,nonpercep,HA,1,23.344539642333984,LA
-David parties with the teacher of the friends that were driving.,nonpercep,LA,2,21.161815643310547,LA
+David parties with the teacher of the friends that was driving.,nonpercep,HA,3,23.344539642333984,LA
+David parties with the teacher of the friends that were driving.,nonpercep,LA,4,21.161815643310547,LA
 The neighbor listened to the son of the doormen that was singing.,percep,HA,1,28.399412155151367,LA
 The neighbor listened to the son of the doormen that were singing.,percep,LA,2,25.577625274658203,LA
-The neighbor attends university with the son of the doormen that was singing.,nonpercep,HA,1,28.810340881347656,LA
-The neighbor attends university with the son of the doormen that were singing.,nonpercep,LA,2,26.612051010131836,LA
+The neighbor attends university with the son of the doormen that was singing.,nonpercep,HA,3,28.810340881347656,LA
+The neighbor attends university with the son of the doormen that were singing.,nonpercep,LA,4,26.612051010131836,LA

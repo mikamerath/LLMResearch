@@ -11,8 +11,8 @@ def main():
     ]
 
     for model_name in model_names:
-        results = run_tests(model_name, "../TestData/english_stimuli_1.csv")
-        results = split_results(results)
+        results = run_tests(model_name, "../TestData/english_stimuli_2.csv")
+        # results = split_results(results)
 
 
 def run_tests(model_name, model_stimuli):
@@ -23,7 +23,10 @@ def run_tests(model_name, model_stimuli):
     )
 
     english_stimuli = pd.read_csv(model_stimuli)
-    english_stimuli = english_stimuli[["sentence", "verb", "human_attachment", "set"]]
+    # For English experiment 1
+    # english_stimuli = english_stimuli[["sentence", "verb", "human_attachment", "set"]]
+    # For English experiment 2
+    english_stimuli = english_stimuli[["sentence", "clause", "human_attachment", "set"]]
 
     results = english_stimuli.copy(deep=True)
     results["surprisal"] = english_stimuli.apply(
@@ -49,7 +52,7 @@ def run_tests(model_name, model_stimuli):
 
     results_model_name = get_model_name(model_name)
     results["llm_attachment"] = surprisals
-    results.to_csv(f"../ResultsDataEN/{results_model_name}_results.csv", index=False)
+    results.to_csv(f"../ResultsDataEN2/{results_model_name}_results.csv", index=False)
     return results
 
 
@@ -85,6 +88,17 @@ def split_results(df):
         nonperceptual_la_df,
         nonperceptual_ha_df,
     ]
+
+
+def split_results_scs(df):
+    rc_df = df[df["clause"] == "RC"]
+    sc_df = df[df["clause"] == "SC"]
+    rc_la_df = rc_df[rc_df["human_attachment"] == "LA"]
+    rc_ha_df = rc_df[rc_df["human_attachment"] == "HA"]
+    sc_la_df = sc_df[sc_df["human_attachment"] == "LA"]
+    sc_ha_df = sc_df[sc_df["human_attachment"] == "HA"]
+
+    return [rc_df, sc_df, rc_la_df, rc_ha_df, sc_la_df, sc_ha_df]
 
 
 # Returns True if va has a higher surprisal and False if vano has a higher surprisal
