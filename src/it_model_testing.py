@@ -29,7 +29,7 @@ def run_tests(model_name, model_stimuli):
     )
 
     italian_stimuli = pd.read_csv(model_stimuli)
-    italian_stimuli = italian_stimuli[["group", "sentence", "verb", "attachment"]]
+    italian_stimuli = italian_stimuli[["set", "sentence", "verb", "attachment"]]
 
     results = italian_stimuli.copy(deep=True)
     results = results.rename({"attachment": "human_attachment"}, axis=1)

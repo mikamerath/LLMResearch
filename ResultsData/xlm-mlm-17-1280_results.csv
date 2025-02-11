@@ -1,85 +1,85 @@
-group,sentence,verb,human_attachment,surprisal,llm_surprisal
-a,Gianni vide il figlio dei medici che correva la maratona,percep,HA,40.640289306640625,LA
-b,Gianni vide il figlio dei medici che correvano la maratona,percep,LA,29.596965789794922,LA
-c,Gianni viveva con il figlio dei medici che correva la maratona,nonpercep,HA,17.92365264892578,HA
-d,Gianni viveva con il figlio dei medici che correvano la maratona,nonpercep,LA,19.74527359008789,HA
-b,Maria sentí la nonna delle ragazze che gridava gli insulti,percep,HA,22.43393898010254,HA
-c,Maria sentí la nonna delle ragazze che gridavano gli insulti,percep,LA,22.808317184448242,HA
-d,Maria lavoró con la nonna delle ragazze che gridava gli insulti,nonpercep,HA,24.668487548828125,LA
-a,Maria lavoró con la nonna delle ragazze che gridavano gli insulti,nonpercep,LA,22.34450340270996,LA
-c,Tommaso guardó la zia delle ragazze che saltava la corda,percep,HA,14.31063461303711,HA
-d,Tommaso guardó la zia delle ragazze che saltavano la corda,percep,LA,37.875389099121094,HA
-a,Tommaso sposó la zia della ragazze che saltava la corda,nonpercep,HA,28.728879928588867,LA
-b,Tommaso sposó la zia della ragazze che saltavano la corda,nonpercep,LA,24.000186920166016,LA
-d,Paola osservó l’ amico dei politici che cucinava il pranzo,percep,HA,27.795543670654297,LA
-a,Paola osservó l’ amico dei politici che cucinavano il pranzo,percep,LA,27.75020408630371,LA
-b,Paola si fidanzó con l’ amico dei politici che cucinava il pranzo,nonpercep,HA,59.565223693847656,LA
-c,Paola si fidanzó con l’ amico dei politici che cucinavano il pranzo,nonpercep,LA,52.04351806640625,LA
-a,Andrea beccó l’ autista dei vicini che fumava la sigaretta,percep,HA,33.900657653808594,HA
-b,Andrea beccó l’ autista dei vicini che fumavano la sigaretta,percep,LA,37.85951614379883,HA
-c,Andrea si esercitó con l’ autista dei vicini che fumavano la sigaretta,nonpercep,HA,17.886943817138672,LA
-d,Andrea si esercitó con l’ autista dei vicini che fumava la sigaretta,nonpercep,LA,23.045251846313477,LA
-b,Lucia osservó il vicino dei segretari che si allenava in palestra,percep,HA,28.900732040405273,LA
-c,Lucia osservó il vicino dei segretari che si allenavano in palestra,percep,LA,26.28536605834961,LA
-d,Lucia si innamoró del vicino dei segretari che si allenava in palestra,nonpercep,HA,23.353252410888672,LA
-a,Lucia si innamoró del vicino dei segretari che si allenavano in palestra,nonpercep,LA,17.617725372314453,LA
-d,Massimo vide l’ insegnante delle amiche che guidava la macchina,percep,HA,35.525516510009766,LA
-a,Massimo vide l’ insegnante delle amiche che guidavano la macchina,percep,LA,29.35488510131836,LA
-b,Massimo uscí con l’ insegnante delle amiche che guidava la macchina,nonpercep,HA,17.186521530151367,LA
-c,Massimo uscí con l’ insegnante delle amiche che guidavano la macchina,nonpercep,LA,16.153301239013672,LA
-a,Antonio filmó la sorella delle amiche che scriveva la lettera,percep,HA,27.023509979248047,LA
-b,Antonio filmó la sorella delle amiche che scrivevano la lettera,percep,LA,23.964017868041992,LA
-c,Antonio sposó la sorella delle amiche che scriveva la lettera,nonpercep,HA,17.335386276245117,HA
-d,Antonio sposó la sorella delle amiche che scrivevano la lettera,nonpercep,LA,19.3116455078125,HA
-b,Rachele sognó l’ amico dei cugini che beveva il vino,percep,HA,30.02296257019043,LA
-c,Rachele sognó l’ amico dei cugini che bevevano il vino,percep,LA,28.269474029541016,LA
-d,Rachele sposó l’ amico dei cugini che beveva il vino,nonpercep,HA,23.69487190246582,LA
-a,Rachele sposó l’ amico dei cugini che bevevano il vino,nonpercep,LA,21.437618255615234,LA
-c,Carlo fotografó i colleghi dell’ impiegato che rubavano l' incasso,percep,HA,29.214426040649414,LA
-d,Carlo fotografó i colleghi dell’ impiegato che rubava l' incasso,percep,LA,44.8915901184082,LA
-a,Carlo odiava i colleghi dell’ impiegato che rubavano l' incasso,nonpercep,HA,16.950817108154297,LA
-b,Carlo odiava i colleghi dell’ impiegato che rubava l' incasso,nonpercep,LA,40.83148193359375,LA
-d,Sara vide gli amici del giudice che guidavano la moto,percep,HA,18.051021575927734,LA
-a,Sara vide gli amici del giudice che guidava la moto,percep,LA,21.6619930267334,LA
-b,Sara conviveva con gli amici del giudice che guidavano la moto,nonpercep,HA,15.34443473815918,LA
-c,Sara conviveva con gli amici del giudice che guidava la moto,nonpercep,LA,17.0938777923584,LA
-a,Francesco immaginó le amiche dell’ estetista che lavoravano la cera,percep,HA,26.07402801513672,HA
-b,Francesco immaginó le amiche dell’ estetista che lavorava la cera,percep,LA,20.282201766967773,HA
-c,Francesco cenó con le amiche dell’ estetista che lavoravano la cera,nonpercep,HA,30.577350616455078,LA
-d,Francesco cenó con le amiche dell’ estetista che lavorava la cera,nonpercep,LA,42.85009765625,LA
-b,Pietro sentí i maestri del ragazzo che cantavano il ritornello,percep,HA,18.130678176879883,HA
-c,Pietro sentí i maestri del ragazzo che cantava il ritornello,percep,LA,16.95311737060547,HA
-d,Pietro si allenó con i maestri del ragazzo che cantavano il ritornello,nonpercep,HA,20.231130599975586,HA
-a,Pietro si allenó con i maestri del ragazzo che cantava il ritornello,nonpercep,LA,20.054935455322266,HA
-d,Mario sorprese le assistenti dell' attrice che rubavano i gioielli,percep,HA,27.07259178161621,LA
-a,Mario sorprese le assistenti dell' attrice che rubava i gioielli,percep,LA,29.100862503051758,LA
-b,Mario si affezionó alle assistenti dell' attrice che rubavano i gioielli,nonpercep,HA,19.933055877685547,LA
-c,Mario si affezionó alle assistenti dell' attrice che rubava i gioielli,nonpercep,LA,23.776098251342773,LA
-a,Giorgio guardó i nipoti dell' infermiere che mangiavano la pizza,percep,HA,22.161935806274414,LA
-b,Giorgio guardó i nipoti dell' infermiere che mangiava la pizza,percep,LA,24.163475036621094,LA
-c,Giorgio è imparentato con i nipoti dell' infermiere che mangiavano la pizza,nonpercep,HA,30.690364837646484,LA
-d,Giorgio è imparentato con i nipoti dell' infermiere che mangiava la pizza,nonpercep,LA,35.50054168701172,LA
-b,Ennio ritraeva i fratelli della donna che fumavano i sigari,percep,HA,43.27115249633789,HA
-c,Ennio ritraeva i fratelli della donna che fumava i sigari,percep,LA,39.45328140258789,HA
-d,Ennio lavoró per i fratelli della donna che fumavano i sigari,nonpercep,HA,44.63747024536133,HA
-a,Ennio lavoró per i fratelli della donna che fumava i sigari,nonpercep,LA,40.953819274902344,HA
-d,Roberto guardó gli amici del pizzaiolo che ballavano il valzer,percep,HA,23.618864059448242,HA
-a,Roberto guardó gli amici del pizzaiolo che ballava il valzer,percep,LA,22.445226669311523,HA
-b,Roberto amó gli amici del pizzaiolo che ballavano il valzer,nonpercep,HA,20.989208221435547,HA
-c,Roberto amó gli amici del pizzaiolo che ballava il valzer,nonpercep,LA,18.133405685424805,HA
-a,Simona fotografó i vicini dell’ infermiera che studiavano le stelle,percep,HA,19.526824951171875,HA
-b,Simona fotografó i vicini dell’ infermiera che studiava le stelle,percep,LA,14.925775527954102,HA
-c,Simona collaboró con i vicini dell’ infermiera che studiavano le stelle,nonpercep,HA,23.003543853759766,HA
-d,Simona collaboró con i vicini dell’ infermiera che studiava le stelle,nonpercep,LA,18.9478702545166,HA
-b,Michele guardó i fratelli del manager che scalavano la montagna,percep,HA,23.36700439453125,HA
-c,Michele guardó i fratelli del manager che scalava la montagna,percep,LA,20.452106475830078,HA
-d,Michele studió con i fratelli del manager che scalavano la montagna,nonpercep,HA,26.449264526367188,HA
-a,Michele studió con i fratelli del manager che scalava la montagna,nonpercep,LA,21.7105655670166,HA
-c,Mario immaginava le amiche della collega che ballavano il liscio,percep,HA,26.128847122192383,HA
-d,Mario immaginava le amiche della collega che ballava il liscio,percep,LA,23.957286834716797,HA
-a,Mario lavoró con le amiche della collega che ballavano il liscio,nonpercep,HA,22.53887367248535,HA
-b,Mario lavoró con le amiche della collega che ballava il liscio,nonpercep,LA,14.246591567993164,HA
-d,Anna ascoltó i figli del vicino che cantavano l' inno,percep,HA,17.8432559967041,HA
-a,Anna ascoltó i figli del vicino che cantava l' inno,percep,LA,9.684897422790527,HA
-b,Anna studió con i figli del vicino che cantavano l' inno,nonpercep,HA,15.5524320602417,HA
-c,Anna studió con i figli del vicino che cantava l' inno,nonpercep,LA,14.13025951385498,HA
+set,sentence,verb,human_attachment,surprisal,llm_surprisal
+1,Gianni vide il figlio dei medici che correva la maratona,percep,HA,40.640289306640625,LA
+1,Gianni vide il figlio dei medici che correvano la maratona,percep,LA,29.596965789794922,LA
+1,Gianni viveva con il figlio dei medici che correva la maratona,nonpercep,HA,17.92365264892578,HA
+1,Gianni viveva con il figlio dei medici che correvano la maratona,nonpercep,LA,19.74527359008789,HA
+2,Maria sentí la nonna delle ragazze che gridava gli insulti,percep,HA,22.43393898010254,HA
+2,Maria sentí la nonna delle ragazze che gridavano gli insulti,percep,LA,22.808317184448242,HA
+2,Maria lavoró con la nonna delle ragazze che gridava gli insulti,nonpercep,HA,24.668487548828125,LA
+2,Maria lavoró con la nonna delle ragazze che gridavano gli insulti,nonpercep,LA,22.34450340270996,LA
+3,Tommaso guardó la zia delle ragazze che saltava la corda,percep,HA,14.31063461303711,HA
+3,Tommaso guardó la zia delle ragazze che saltavano la corda,percep,LA,37.875389099121094,HA
+3,Tommaso sposó la zia della ragazze che saltava la corda,nonpercep,HA,28.728879928588867,LA
+3,Tommaso sposó la zia della ragazze che saltavano la corda,nonpercep,LA,24.000186920166016,LA
+4,Paola osservó l’ amico dei politici che cucinava il pranzo,percep,HA,27.795543670654297,LA
+4,Paola osservó l’ amico dei politici che cucinavano il pranzo,percep,LA,27.75020408630371,LA
+4,Paola si fidanzó con l’ amico dei politici che cucinava il pranzo,nonpercep,HA,59.565223693847656,LA
+4,Paola si fidanzó con l’ amico dei politici che cucinavano il pranzo,nonpercep,LA,52.04351806640625,LA
+5,Andrea beccó l’ autista dei vicini che fumava la sigaretta,percep,HA,33.900657653808594,HA
+5,Andrea beccó l’ autista dei vicini che fumavano la sigaretta,percep,LA,37.85951614379883,HA
+5,Andrea si esercitó con l’ autista dei vicini che fumavano la sigaretta,nonpercep,HA,17.886943817138672,LA
+5,Andrea si esercitó con l’ autista dei vicini che fumava la sigaretta,nonpercep,LA,23.045251846313477,LA
+6,Lucia osservó il vicino dei segretari che si allenava in palestra,percep,HA,28.900732040405273,LA
+6,Lucia osservó il vicino dei segretari che si allenavano in palestra,percep,LA,26.28536605834961,LA
+6,Lucia si innamoró del vicino dei segretari che si allenava in palestra,nonpercep,HA,23.353252410888672,LA
+6,Lucia si innamoró del vicino dei segretari che si allenavano in palestra,nonpercep,LA,17.617725372314453,LA
+8,Massimo vide l’ insegnante delle amiche che guidava la macchina,percep,HA,35.525516510009766,LA
+8,Massimo vide l’ insegnante delle amiche che guidavano la macchina,percep,LA,29.35488510131836,LA
+8,Massimo uscí con l’ insegnante delle amiche che guidava la macchina,nonpercep,HA,17.186521530151367,LA
+8,Massimo uscí con l’ insegnante delle amiche che guidavano la macchina,nonpercep,LA,16.153301239013672,LA
+9,Antonio filmó la sorella delle amiche che scriveva la lettera,percep,HA,27.023509979248047,LA
+9,Antonio filmó la sorella delle amiche che scrivevano la lettera,percep,LA,23.964017868041992,LA
+9,Antonio sposó la sorella delle amiche che scriveva la lettera,nonpercep,HA,17.335386276245117,HA
+9,Antonio sposó la sorella delle amiche che scrivevano la lettera,nonpercep,LA,19.3116455078125,HA
+10,Rachele sognó l’ amico dei cugini che beveva il vino,percep,HA,30.02296257019043,LA
+10,Rachele sognó l’ amico dei cugini che bevevano il vino,percep,LA,28.269474029541016,LA
+10,Rachele sposó l’ amico dei cugini che beveva il vino,nonpercep,HA,23.69487190246582,LA
+10,Rachele sposó l’ amico dei cugini che bevevano il vino,nonpercep,LA,21.437618255615234,LA
+11,Carlo fotografó i colleghi dell’ impiegato che rubavano l' incasso,percep,HA,29.214426040649414,LA
+11,Carlo fotografó i colleghi dell’ impiegato che rubava l' incasso,percep,LA,44.8915901184082,LA
+11,Carlo odiava i colleghi dell’ impiegato che rubavano l' incasso,nonpercep,HA,16.950817108154297,LA
+11,Carlo odiava i colleghi dell’ impiegato che rubava l' incasso,nonpercep,LA,40.83148193359375,LA
+12,Sara vide gli amici del giudice che guidavano la moto,percep,HA,18.051021575927734,LA
+12,Sara vide gli amici del giudice che guidava la moto,percep,LA,21.6619930267334,LA
+12,Sara conviveva con gli amici del giudice che guidavano la moto,nonpercep,HA,15.34443473815918,LA
+12,Sara conviveva con gli amici del giudice che guidava la moto,nonpercep,LA,17.0938777923584,LA
+13,Francesco immaginó le amiche dell’ estetista che lavoravano la cera,percep,HA,26.07402801513672,HA
+13,Francesco immaginó le amiche dell’ estetista che lavorava la cera,percep,LA,20.282201766967773,HA
+13,Francesco cenó con le amiche dell’ estetista che lavoravano la cera,nonpercep,HA,30.577350616455078,LA
+13,Francesco cenó con le amiche dell’ estetista che lavorava la cera,nonpercep,LA,42.85009765625,LA
+14,Pietro sentí i maestri del ragazzo che cantavano il ritornello,percep,HA,18.130678176879883,HA
+14,Pietro sentí i maestri del ragazzo che cantava il ritornello,percep,LA,16.95311737060547,HA
+14,Pietro si allenó con i maestri del ragazzo che cantavano il ritornello,nonpercep,HA,20.231130599975586,HA
+14,Pietro si allenó con i maestri del ragazzo che cantava il ritornello,nonpercep,LA,20.054935455322266,HA
+16,Mario sorprese le assistenti dell' attrice che rubavano i gioielli,percep,HA,27.07259178161621,LA
+16,Mario sorprese le assistenti dell' attrice che rubava i gioielli,percep,LA,29.100862503051758,LA
+16,Mario si affezionó alle assistenti dell' attrice che rubavano i gioielli,nonpercep,HA,19.933055877685547,LA
+16,Mario si affezionó alle assistenti dell' attrice che rubava i gioielli,nonpercep,LA,23.776098251342773,LA
+17,Giorgio guardó i nipoti dell' infermiere che mangiavano la pizza,percep,HA,22.161935806274414,LA
+17,Giorgio guardó i nipoti dell' infermiere che mangiava la pizza,percep,LA,24.163475036621094,LA
+17,Giorgio è imparentato con i nipoti dell' infermiere che mangiavano la pizza,nonpercep,HA,30.690364837646484,LA
+17,Giorgio è imparentato con i nipoti dell' infermiere che mangiava la pizza,nonpercep,LA,35.50054168701172,LA
+18,Ennio ritraeva i fratelli della donna che fumavano i sigari,percep,HA,43.27115249633789,HA
+18,Ennio ritraeva i fratelli della donna che fumava i sigari,percep,LA,39.45328140258789,HA
+18,Ennio lavoró per i fratelli della donna che fumavano i sigari,nonpercep,HA,44.63747024536133,HA
+18,Ennio lavoró per i fratelli della donna che fumava i sigari,nonpercep,LA,40.953819274902344,HA
+20,Roberto guardó gli amici del pizzaiolo che ballavano il valzer,percep,HA,23.618864059448242,HA
+20,Roberto guardó gli amici del pizzaiolo che ballava il valzer,percep,LA,22.445226669311523,HA
+20,Roberto amó gli amici del pizzaiolo che ballavano il valzer,nonpercep,HA,20.989208221435547,HA
+20,Roberto amó gli amici del pizzaiolo che ballava il valzer,nonpercep,LA,18.133405685424805,HA
+21,Simona fotografó i vicini dell’ infermiera che studiavano le stelle,percep,HA,19.526824951171875,HA
+21,Simona fotografó i vicini dell’ infermiera che studiava le stelle,percep,LA,14.925775527954102,HA
+21,Simona collaboró con i vicini dell’ infermiera che studiavano le stelle,nonpercep,HA,23.003543853759766,HA
+21,Simona collaboró con i vicini dell’ infermiera che studiava le stelle,nonpercep,LA,18.9478702545166,HA
+22,Michele guardó i fratelli del manager che scalavano la montagna,percep,HA,23.36700439453125,HA
+22,Michele guardó i fratelli del manager che scalava la montagna,percep,LA,20.452106475830078,HA
+22,Michele studió con i fratelli del manager che scalavano la montagna,nonpercep,HA,26.449264526367188,HA
+22,Michele studió con i fratelli del manager che scalava la montagna,nonpercep,LA,21.7105655670166,HA
+23,Mario immaginava le amiche della collega che ballavano il liscio,percep,HA,26.128847122192383,HA
+23,Mario immaginava le amiche della collega che ballava il liscio,percep,LA,23.957286834716797,HA
+23,Mario lavoró con le amiche della collega che ballavano il liscio,nonpercep,HA,22.53887367248535,HA
+23,Mario lavoró con le amiche della collega che ballava il liscio,nonpercep,LA,14.246591567993164,HA
+24,Anna ascoltó i figli del vicino che cantavano l' inno,percep,HA,17.8432559967041,HA
+24,Anna ascoltó i figli del vicino che cantava l' inno,percep,LA,9.684897422790527,HA
+24,Anna studió con i figli del vicino che cantavano l' inno,nonpercep,HA,15.5524320602417,HA
+24,Anna studió con i figli del vicino che cantava l' inno,nonpercep,LA,14.13025951385498,HA

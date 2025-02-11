@@ -11,7 +11,11 @@ def main():
     ]
 
     for model_name in model_names:
-        results = run_tests(model_name, "../TestData/english_stimuli_2.csv")
+        # For English experiment 1
+        results = run_tests(model_name, "../TestData/english_stimuli_1.csv")
+
+        # For English experiment 2
+        # results = run_tests(model_name, "../TestData/english_stimuli_2.csv")
         # results = split_results(results)
 
 
@@ -24,9 +28,9 @@ def run_tests(model_name, model_stimuli):
 
     english_stimuli = pd.read_csv(model_stimuli)
     # For English experiment 1
-    # english_stimuli = english_stimuli[["sentence", "verb", "human_attachment", "set"]]
+    english_stimuli = english_stimuli[["sentence", "verb", "human_attachment", "set"]]
     # For English experiment 2
-    english_stimuli = english_stimuli[["sentence", "clause", "human_attachment", "set"]]
+    # english_stimuli = english_stimuli[["sentence", "clause", "human_attachment", "set"]]
 
     results = english_stimuli.copy(deep=True)
     results["surprisal"] = english_stimuli.apply(
@@ -52,7 +56,10 @@ def run_tests(model_name, model_stimuli):
 
     results_model_name = get_model_name(model_name)
     results["llm_attachment"] = surprisals
-    results.to_csv(f"../ResultsDataEN2/{results_model_name}_results.csv", index=False)
+    # English experiment 1
+    results.to_csv(f"../ResultsDataEN/{results_model_name}_results.csv", index=False)
+    # English experiment 2
+    # results.to_csv(f"../ResultsDataEN2/{results_model_name}_results.csv", index=False)
     return results
 
 

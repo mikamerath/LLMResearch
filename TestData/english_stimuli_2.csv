@@ -1,97 +1,97 @@
 set,sentence,clause,human_attachment
 1,The picture of the son of the doctors that was having dinner is old.,SC,HA
-2,The picture of the son of the doctors that were having dinner is old.,SC,LA
-3,The car of the son of the doctors that was having dinner is old.,RC,HA
-4,The car of the son of the doctors that were having dinner is old.,RC,LA
-1,The sound of the grandma of the girls that was screaming is annoying.,SC,HA
+1,The picture of the son of the doctors that were having dinner is old.,SC,LA
+1,The car of the son of the doctors that was having dinner is old.,RC,HA
+1,The car of the son of the doctors that were having dinner is old.,RC,LA
+2,The sound of the grandma of the girls that was screaming is annoying.,SC,HA
 2,The sound of the grandma of the girls that were screaming is annoying.,SC,LA
-3,The comb of the grandma of the girls that was screaming is black.,RC,HA
-4,The comb of the grandma of the girls that were screaming is black.,RC,LA
-1,The film of the teacher of the boys that was singing is of low quality.,SC,HA
-2,The film of the teacher of the boys that were singing is of low quality.,SC,LA
+2,The comb of the grandma of the girls that was screaming is black.,RC,HA
+2,The comb of the grandma of the girls that were screaming is black.,RC,LA
+3,The film of the teacher of the boys that was singing is of low quality.,SC,HA
+3,The film of the teacher of the boys that were singing is of low quality.,SC,LA
 3,The jacket of the teacher of the boys that was singing is red.RC,RC,HA
-4,The jacket of the teacher of the boys that were singing is red.SC,RC,LA
-1,The drawing of the aunt of the girls that was jumping is pretty.,SC,HA
-2,The drawing of the aunt of the girls that were jumping is pretty.,SC,LA
-3,The house of the aunt of the girls that was jumping is pretty.,RC,HA
+3,The jacket of the teacher of the boys that were singing is red.SC,RC,LA
+4,The drawing of the aunt of the girls that was jumping is pretty.,SC,HA
+4,The drawing of the aunt of the girls that were jumping is pretty.,SC,LA
+4,The house of the aunt of the girls that was jumping is pretty.,RC,HA
 4,The house of the aunt of the girls that were jumping is pretty.,RC,LA
-1,The recording of the daughter of the policemen that was talking is funny.,SC,HA
-2,The recording of the daughter of the policemen that were talking is funny.,SC,LA
-3,The dog of the daughter of the policemen that was talking is funny.,RC,HA
-4,The dog of the daughter of the policemen that were talking is funny.,RC,LA
-1,The scene of the friend of the politicians that was cooking is long.,SC,HA
-2,The scene of the friend of the politicians that were cooking is long.,SC,LA
-3,The boat of the friend of the politicians that was cooking is long.RC,RC,HA
-4,The boat of the friend of the politicians that were cooking is long.SC,RC,LA
-1,The sight of the maid of the actresses that was stealing is horrible.RC,SC,HA
-2,The sight of the maid of the actresses that were stealing is horrible.SC,SC,LA
-3,The scarf of the maid of the actresses that was stealing is horrible.,RC,HA
-4,The scarf of the maid of the actresses that were stealing is horrible.,RC,LA
-1,The video of the chauffeur of the neighbors that was swimming is boring.,SC,HA
-2,The video of the chauffeur of the neighbors that were swimming is boring.,SC,LA
-3,The dog of the chauffeur of the neighbors that was swimming is smelly.,RC,HA
-4,The dog of the chauffeur of the neighbors that were swimming is smelly.,RC,LA
-1,The footage of the son of the maids that was exercising is missing.,SC,HA
-2,The footage of the son of the maids that were exercising is missing.,SC,LA
-3,The wallet of the son of the maids that was exercising is missing.,RC,HA
-4,The wallet of the son of the maids that were exercising is missing.,RC,LA
-1,The image of the nephew of the nurses that was eating is amusing.,SC,HA
-2,The image of the nephew of the nurses that were eating is amusing.,SC,LA
-3,The life of the nephew of the nurses that was eating is amusing.,RC,HA
-4,The life of the nephew of the nurses that were eating is amusing.,RC,LA
-1,The sound of the co-worker of the butchers that was running is disturbing.,SC,HA
-2,The sound of the co-worker of the butchers that were running is disturbing.,SC,LA
-3,The moustache of the co-worker of the butchers that was running is disturbing.,RC,HA
-4,The moustache of the co-worker of the butchers that were running is disturbing.,RC,LA
-1,The recollection of the friend of the judges that was driving is fuzzy.,SC,HA
-2,The recollection of the friend of the judges that were driving is fuzzy.,SC,LA
-3,The hair of the friend of the judges that was driving is fuzzy.,RC,HA
-4,The hair of the friend of the judges that were driving is fuzzy.,RC,LA
-1,The noise of the friend of the flower girls that was working is unbearable.,SC,HA
-2,The noise of the friend of the flower girls that were working is unbearable.,SC,LA
-3,The toothache of the friend of the flower girls that was working is unbearable.,RC,HA
-4,The toothache of the friend of the flower girls that were working is unbearable.,RC,LA
-1,The scene of the friend of the brothers that was drinking is sad.,SC,HA
-2,The scene of the friend of the brothers that were drinking is sad.,SC,LA
-3,The office of the friend of the brothers that was drinking messy.,RC,HA
-4,The office of the friend of the brothers that were drinking messy.,RC,LA
-1,The depiction of the grandson of the women that was smoking is ugly.,SC,HA
-2,The depiction of the grandson of the women that were smoking is ugly.,SC,LA
-3,The watch of the grandson of the women that was smoking is ugly.,RC,HA
-4,The watch of the grandson of the women that were smoking is ugly.,RC,LA
-1,The sound of the agent of the players that was snoring is terrible.,SC,HA
-2,The sound of the agent of the players that were snoring is terrible.,SC,LA
-3,The t-shirt of the agent of the players that was snoring is terrible.,RC,HA
-4,The t-shirt of the agent of the players that were snoring is terrible.,RC,LA
-1,The portrayal of the cousin of the lawyers that was whistling is lovely.,SC,HA
-2,The portrayal of the cousin of the lawyers that were whistling is lovely.,SC,LA
-3,The smile of the cousin of the lawyers that was whistling is lovely.,RC,HA
-4,The smile of the cousin of the lawyers that were whistling is lovely.,RC,LA
-1,The energy of the friend of the shoemakers that was dancing is amazing.,SC,HA
-2,The energy of the friend of the shoemakers that were dancing is amazing.,SC,LA
-3,The pool of the friend of the shoemakers that was dancing is amazing.,RC,HA
-4,The pool of the friend of the shoemakers that were dancing is amazing.,RC,LA
-1,The idea of the stepson of the nurses that was studying is surprising.,SC,HA
-2,The idea of the stepson of the nurses that were studying is surprising.,SC,LA
-3,The advice of the stepson of the nurses that was studying is surprising.,RC,HA
-4,The advice of the stepson of the nurses that were studying is surprising.,RC,LA
-1,The memory of the brother of the CEOs that was bleeding is uncomfortable.,SC,HA
-2,The memory of the brother of the CEOs that were bleeding is uncomfortable.,SC,LA
-3,The couch of the brother of the CEOs that was bleeding is uncomfortable.,RC,HA
-4,The couch of the brother of the CEOs that were bleeding is uncomfortable.,RC,LA
-1,The vision of the friend of the sisters that was sewing is boring.,SC,HA
-2,The vision of the friend of the sisters that were sewing is boring.,SC,LA
-3,The work of the friend of the sisters that was sewing is boring.,RC,HA
-4,The work of the friend of the sisters that were sewing is boring.,RC,LA
-1,The sight of the sister of the colleagues that was dancing is extraordinary.,SC,HA
-2,The sight of the sister of the colleagues that were dancing is extraordinary.,SC,LA
-3,The mansion of the sister of the colleagues that was dancing is extraordinary.,RC,HA
-4,The mansion of the sister of the colleagues that were dancing is extraordinary.,RC,LA
-1,The film of the teacher of the friends that was driving is disturbing.,SC,HA
-2,The film of the teacher of the friends that were driving is disturbing.,SC,LA
-3,The book of the teacher of the friends that was driving is disturbing.,RC,HA
-4,The book of the teacher of the friends that were driving is disturbing.,RC,LA
-1,The video of the son of the doormen that was singing is awful.,SC,HA
-2,The video of the son of the doormen that were singing is awful.,SC,LA
-3,The car of the son of the doormen that was singing is ugly.,RC,HA
-4,The car of the son of the doormen that were singing is ugly.,RC,LA
+5,The recording of the daughter of the policemen that was talking is funny.,SC,HA
+5,The recording of the daughter of the policemen that were talking is funny.,SC,LA
+5,The dog of the daughter of the policemen that was talking is funny.,RC,HA
+5,The dog of the daughter of the policemen that were talking is funny.,RC,LA
+6,The scene of the friend of the politicians that was cooking is long.,SC,HA
+6,The scene of the friend of the politicians that were cooking is long.,SC,LA
+6,The boat of the friend of the politicians that was cooking is long.RC,RC,HA
+6,The boat of the friend of the politicians that were cooking is long.SC,RC,LA
+7,The sight of the maid of the actresses that was stealing is horrible.RC,SC,HA
+7,The sight of the maid of the actresses that were stealing is horrible.SC,SC,LA
+7,The scarf of the maid of the actresses that was stealing is horrible.,RC,HA
+7,The scarf of the maid of the actresses that were stealing is horrible.,RC,LA
+8,The video of the chauffeur of the neighbors that was swimming is boring.,SC,HA
+8,The video of the chauffeur of the neighbors that were swimming is boring.,SC,LA
+8,The dog of the chauffeur of the neighbors that was swimming is smelly.,RC,HA
+8,The dog of the chauffeur of the neighbors that were swimming is smelly.,RC,LA
+9,The footage of the son of the maids that was exercising is missing.,SC,HA
+9,The footage of the son of the maids that were exercising is missing.,SC,LA
+9,The wallet of the son of the maids that was exercising is missing.,RC,HA
+9,The wallet of the son of the maids that were exercising is missing.,RC,LA
+10,The image of the nephew of the nurses that was eating is amusing.,SC,HA
+10,The image of the nephew of the nurses that were eating is amusing.,SC,LA
+10,The life of the nephew of the nurses that was eating is amusing.,RC,HA
+10,The life of the nephew of the nurses that were eating is amusing.,RC,LA
+11,The sound of the co-worker of the butchers that was running is disturbing.,SC,HA
+11,The sound of the co-worker of the butchers that were running is disturbing.,SC,LA
+11,The moustache of the co-worker of the butchers that was running is disturbing.,RC,HA
+11,The moustache of the co-worker of the butchers that were running is disturbing.,RC,LA
+12,The recollection of the friend of the judges that was driving is fuzzy.,SC,HA
+12,The recollection of the friend of the judges that were driving is fuzzy.,SC,LA
+12,The hair of the friend of the judges that was driving is fuzzy.,RC,HA
+12,The hair of the friend of the judges that were driving is fuzzy.,RC,LA
+13,The noise of the friend of the flower girls that was working is unbearable.,SC,HA
+13,The noise of the friend of the flower girls that were working is unbearable.,SC,LA
+13,The toothache of the friend of the flower girls that was working is unbearable.,RC,HA
+13,The toothache of the friend of the flower girls that were working is unbearable.,RC,LA
+14,The scene of the friend of the brothers that was drinking is sad.,SC,HA
+14,The scene of the friend of the brothers that were drinking is sad.,SC,LA
+14,The office of the friend of the brothers that was drinking messy.,RC,HA
+14,The office of the friend of the brothers that were drinking messy.,RC,LA
+15,The depiction of the grandson of the women that was smoking is ugly.,SC,HA
+15,The depiction of the grandson of the women that were smoking is ugly.,SC,LA
+15,The watch of the grandson of the women that was smoking is ugly.,RC,HA
+15,The watch of the grandson of the women that were smoking is ugly.,RC,LA
+16,The sound of the agent of the players that was snoring is terrible.,SC,HA
+16,The sound of the agent of the players that were snoring is terrible.,SC,LA
+16,The t-shirt of the agent of the players that was snoring is terrible.,RC,HA
+16,The t-shirt of the agent of the players that were snoring is terrible.,RC,LA
+17,The portrayal of the cousin of the lawyers that was whistling is lovely.,SC,HA
+17,The portrayal of the cousin of the lawyers that were whistling is lovely.,SC,LA
+17,The smile of the cousin of the lawyers that was whistling is lovely.,RC,HA
+17,The smile of the cousin of the lawyers that were whistling is lovely.,RC,LA
+18,The energy of the friend of the shoemakers that was dancing is amazing.,SC,HA
+18,The energy of the friend of the shoemakers that were dancing is amazing.,SC,LA
+18,The pool of the friend of the shoemakers that was dancing is amazing.,RC,HA
+18,The pool of the friend of the shoemakers that were dancing is amazing.,RC,LA
+19,The idea of the stepson of the nurses that was studying is surprising.,SC,HA
+19,The idea of the stepson of the nurses that were studying is surprising.,SC,LA
+19,The advice of the stepson of the nurses that was studying is surprising.,RC,HA
+19,The advice of the stepson of the nurses that were studying is surprising.,RC,LA
+20,The memory of the brother of the CEOs that was bleeding is uncomfortable.,SC,HA
+20,The memory of the brother of the CEOs that were bleeding is uncomfortable.,SC,LA
+20,The couch of the brother of the CEOs that was bleeding is uncomfortable.,RC,HA
+20,The couch of the brother of the CEOs that were bleeding is uncomfortable.,RC,LA
+21,The vision of the friend of the sisters that was sewing is boring.,SC,HA
+21,The vision of the friend of the sisters that were sewing is boring.,SC,LA
+21,The work of the friend of the sisters that was sewing is boring.,RC,HA
+21,The work of the friend of the sisters that were sewing is boring.,RC,LA
+22,The sight of the sister of the colleagues that was dancing is extraordinary.,SC,HA
+22,The sight of the sister of the colleagues that were dancing is extraordinary.,SC,LA
+22,The mansion of the sister of the colleagues that was dancing is extraordinary.,RC,HA
+22,The mansion of the sister of the colleagues that were dancing is extraordinary.,RC,LA
+23,The film of the teacher of the friends that was driving is disturbing.,SC,HA
+23,The film of the teacher of the friends that were driving is disturbing.,SC,LA
+23,The book of the teacher of the friends that was driving is disturbing.,RC,HA
+23,The book of the teacher of the friends that were driving is disturbing.,RC,LA
+24,The video of the son of the doormen that was singing is awful.,SC,HA
+24,The video of the son of the doormen that were singing is awful.,SC,LA
+24,The car of the son of the doormen that was singing is ugly.,RC,HA
+24,The car of the son of the doormen that were singing is ugly.,RC,LA

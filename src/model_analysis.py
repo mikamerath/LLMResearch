@@ -10,14 +10,15 @@ from en_model_testing import split_results, split_results_scs
 def main():
     for file in os.listdir("../ResultsData"):
         data_df = pd.read_csv("../ResultsData/" + file)
-        all_split_results = split_results(data_df)
         get_mixed_linear_effect(data_df)
         print(file)
 
 
 def get_mixed_linear_effect(df):
     result_model = smf.mixedlm(
-        "surprisal ~ clause * human_attachment", data=df, groups=df["set"]
+        "surprisal ~ verb + human_attachment + verb*human_attachment + (1|set)",
+        data=df,
+        groups=df["set"],
     )
     fitted_model = result_model.fit()
     print(fitted_model.summary())

@@ -9,13 +9,18 @@ from en_model_testing import split_results, split_results_scs
 def main():
     for file in os.listdir("../ResultsDataEN"):
         data_df = pd.read_csv("../ResultsDataEN/" + file)
-        get_mixed_linear_effect(data_df, "surprisal ~ verb * human_attachment")
+        get_mixed_linear_effect(
+            data_df, "surprisal ~ verb + human_attachment + verb * human_attachment"
+        )
         print("EN: " + file)
 
-    for file in os.listdir("../ResultsDataEN2"):
-        data_df = pd.read_csv("../ResultsDataEN2/" + file)
-        get_mixed_linear_effect(data_df, "surprisal ~ clause * human_attachment")
-        print("EN2: " + file)
+    # for file in os.listdir("../ResultsDataEN2"):
+    #     data_df = pd.read_csv("../ResultsDataEN2/" + file)
+    #     get_mixed_linear_effect(
+    #         data_df,
+    #         "surprisal ~ clause + human_attachment + clause * human_attachment",
+    #     )
+    #     print("EN2: " + file)
 
 
 def get_mixed_linear_effect(df, model_equation):
