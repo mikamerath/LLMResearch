@@ -16,7 +16,7 @@ def main():
 
 def get_mixed_linear_effect(df):
     result_model = smf.mixedlm(
-        "surprisal ~ verb + human_attachment + verb*human_attachment + (1|set)",
+        "surprisal ~ verb*human_attachment",
         data=df,
         groups=df["set"],
     )
