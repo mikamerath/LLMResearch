@@ -14,13 +14,13 @@ def main():
         )
         print("EN: " + file)
 
-    for file in os.listdir("../ResultsDataEN2"):
-        data_df = pd.read_csv("../ResultsDataEN2/" + file)
-        get_mixed_linear_effect(
-            data_df,
-            "surprisal ~ clause + human_attachment + clause * human_attachment",
-        )
-        print("EN2: " + file)
+    # for file in os.listdir("../ResultsDataEN2"):
+    #     data_df = pd.read_csv("../ResultsDataEN2/" + file)
+    #     get_mixed_linear_effect(
+    #         data_df,
+    #         "surprisal ~ clause + human_attachment + clause * human_attachment",
+    #     )
+    #     print("EN2: " + file)
 
 
 def get_mixed_linear_effect(df, model_equation):

@@ -1,4 +1,4 @@
-set,sentence,verb,human_attachment,surprisal,llm_surprisal
+set,sentence,verb,human_attachment,surprisal,llm_attachment
 1,Gianni vide il figlio dei medici che correva la maratona,percep,HA,59.50208282470703,LA
 1,Gianni vide il figlio dei medici che correvano la maratona,percep,LA,49.92719650268555,LA
 1,Gianni viveva con il figlio dei medici che correva la maratona,nonpercep,HA,61.05681228637695,LA

@@ -55,7 +55,7 @@ def run_tests(model_name, model_stimuli):
                 surprisals += ["HA"] * 2
 
     results_model_name = get_model_name(model_name)
-    results["llm_surprisal"] = surprisals
+    results["llm_attachment"] = surprisals
     results.to_csv(f"../ResultsData/{results_model_name}_results.csv", index=False)
     return results
 
