@@ -44,12 +44,12 @@ def run_tests(model_name, model_stimuli):
     rows = results.iterrows()
     for (i, row1), (j, row2) in zip(rows, rows):
         if row1["surprisal"] > row2["surprisal"]:
-            if "vano" in row1["sentence"]:
+            if "were" in row1["sentence"]:
                 surprisals += ["HA"] * 2
             else:
                 surprisals += ["LA"] * 2
         else:
-            if "vano" in row1["sentence"]:
+            if "were" in row1["sentence"]:
                 surprisals += ["LA"] * 2
             else:
                 surprisals += ["HA"] * 2
@@ -105,7 +105,7 @@ def split_results_scs(df):
     sc_la_df = sc_df[sc_df["human_attachment"] == "LA"]
     sc_ha_df = sc_df[sc_df["human_attachment"] == "HA"]
 
-    return [rc_df, sc_df, rc_la_df, rc_ha_df, sc_la_df, sc_ha_df]
+    return [sc_df, rc_df, sc_la_df, sc_ha_df, rc_la_df, rc_ha_df]
 
 
 # Returns True if va has a higher surprisal and False if vano has a higher surprisal

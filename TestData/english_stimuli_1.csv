@@ -5,8 +5,8 @@ set,verb,sentence,clause,human_attachment
 1,nonpercep,Jim shares the house with the son of the doctors that were having dinner.,RC,LA
 2,percep,Kelly heard the grandma of the girls that was screaming.,RC,HA
 2,percep,Kelly heard the grandma of the girls that were screaming.,SC,LA
-2,nonpercep,Kelly works with the grandma of the girl that was screaming.,RC,HA
-2,nonpercep,Kelly works with the grandma of the girl that were screaming.,SC,LA
+2,nonpercep,Kelly works with the grandma of the girls that was screaming.,RC,HA
+2,nonpercep,Kelly works with the grandma of the girls that were screaming.,SC,LA
 3,percep,John heard the teacher of the boys that was singing.,RC,HA
 3,percep,John heard the teacher of the boys that were singing.,SC,LA
 3,nonpercep,John runs with the teacher of the boys that was singing.,RC,HA
