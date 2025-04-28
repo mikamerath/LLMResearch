@@ -6,7 +6,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 def main():
     model_names = [
         # "bert-base-multilingual-cased",
-        # "bert-base-uncased",
+        "bert-base-uncased",
         # "xlm-roberta-large",
         # "FacebookAI/xlm-mlm-17-1280",
         "gpt2"
@@ -14,12 +14,11 @@ def main():
 
     for model_name in model_names:
         # For English experiment 1
-        print(model_name)
-        results = run_tests(model_name, "../TestData/english_stimuli_1.csv")
+        # print(model_name)
+        # results = run_tests(model_name, "../TestData/english_stimuli_1.csv")
 
         # For English experiment 2
-        # results = run_tests(model_name, "../TestData/english_stimuli_2.csv")
-        # results = split_results(results)
+        results = run_tests(model_name, "../TestData/english_stimuli_2.csv")
 
 
 def run_tests(model_name, model_stimuli):
@@ -31,9 +30,9 @@ def run_tests(model_name, model_stimuli):
 
     english_stimuli = pd.read_csv(model_stimuli)
     # For English experiment 1
-    english_stimuli = english_stimuli[["sentence", "verb", "human_attachment", "set"]]
+    # english_stimuli = english_stimuli[["sentence", "verb", "human_attachment", "set"]]
     # For English experiment 2
-    # english_stimuli = english_stimuli[["sentence", "clause", "human_attachment", "set"]]
+    english_stimuli = english_stimuli[["sentence", "clause", "human_attachment", "set"]]
 
     results = english_stimuli.copy(deep=True)
     results["surprisal"] = english_stimuli.apply(
@@ -63,7 +62,7 @@ def run_tests(model_name, model_stimuli):
     # English experiment 1
     results.to_csv(f"../ResultsDataEN/{results_model_name}_results.csv", index=False)
     # English experiment 2
-    # results.to_csv(f"../ResultsDataEN2/{results_model_name}_results.csv", index=False)
+    results.to_csv(f"../ResultsDataEN2/{results_model_name}_results.csv", index=False)
     return results
 
 
@@ -117,7 +116,6 @@ def get_attachment_surprisals(logprobs):
     found_that = False
     for i, prob in enumerate(logprobs[0]):
         if "that" in prob[0]:
-            print("Found that")
             found_that = True
         if "was" in prob[0] and found_that:
             return prob[1]
