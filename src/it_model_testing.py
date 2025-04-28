@@ -8,12 +8,14 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 def main():
     model_names = [
-        "LorenzoDeMattei/GePpeTto",
-        "m-polignano-uniba/bert_uncased_L-12_H-768_A-12_italian_alb3rt0",
-        # # "gsarti/it5-base",
-        "bert-base-multilingual-cased",
-        "xlm-roberta-large",
-        "FacebookAI/xlm-mlm-17-1280",
+        # "LorenzoDeMattei/GePpeTto",
+        # "m-polignano-uniba/bert_uncased_L-12_H-768_A-12_italian_alb3rt0",
+        # "gsarti/it5-base",
+        # "bert-base-multilingual-cased",
+        # "xlm-roberta-large",
+        # "FacebookAI/xlm-mlm-17-1280",
+        "Musixmatch/umberto-commoncrawl-cased-v1"
+
     ]
 
     for model_name in model_names:
@@ -39,6 +41,8 @@ def run_tests(model_name, model_stimuli):
         ),
         axis=1,
     )
+
+    results = results[results["surprisal"].notna()]
 
     surprisals = []
     rows = results.iterrows()
@@ -96,10 +100,10 @@ def split_results(df):
 
 # Returns True if va has a higher surprisal and False if vano has a higher surprisal
 def get_attachment_surprisals(logprobs):
-    # print(logprobs)
     found_che = False
+    print(logprobs)
     for i, prob in enumerate(logprobs[0]):
-        if prob[0] == "che":
+        if "che" in prob[0] and len(prob[0]) <= 4:
             found_che = True
         if "va" in prob[0] and found_che:
             return prob[1]

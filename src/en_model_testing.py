@@ -5,13 +5,16 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 def main():
     model_names = [
-        "bert-base-multilingual-cased",
-        "xlm-roberta-large",
-        "FacebookAI/xlm-mlm-17-1280",
+        # "bert-base-multilingual-cased",
+        # "bert-base-uncased",
+        # "xlm-roberta-large",
+        # "FacebookAI/xlm-mlm-17-1280",
+        "gpt2"
     ]
 
     for model_name in model_names:
         # For English experiment 1
+        print(model_name)
         results = run_tests(model_name, "../TestData/english_stimuli_1.csv")
 
         # For English experiment 2
@@ -41,6 +44,7 @@ def run_tests(model_name, model_stimuli):
     )
 
     surprisals = []
+    print(results)
     rows = results.iterrows()
     for (i, row1), (j, row2) in zip(rows, rows):
         if row1["surprisal"] > row2["surprisal"]:
@@ -108,13 +112,16 @@ def split_results_scs(df):
     return [sc_df, rc_df, sc_la_df, sc_ha_df, rc_la_df, rc_ha_df]
 
 
-# Returns True if va has a higher surprisal and False if vano has a higher surprisal
+# Returns surprisal value of 
 def get_attachment_surprisals(logprobs):
-    # print(logprobs)
+    found_that = False
     for i, prob in enumerate(logprobs[0]):
-        if prob[0] == "was":
+        if "that" in prob[0]:
+            print("Found that")
+            found_that = True
+        if "was" in prob[0] and found_that:
             return prob[1]
-        elif prob[0] == "were":
+        elif "were" in prob[0] and found_that:
             return prob[1]
 
 
