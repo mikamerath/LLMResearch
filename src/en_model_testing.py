@@ -5,10 +5,10 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 def main():
     model_names = [
-        # "bert-base-multilingual-cased",
+        "bert-base-multilingual-cased",
         "bert-base-uncased",
-        # "xlm-roberta-large",
-        # "FacebookAI/xlm-mlm-17-1280",
+        "xlm-roberta-large",
+        "FacebookAI/xlm-mlm-17-1280",
         "gpt2"
     ]
 
