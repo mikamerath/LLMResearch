@@ -1,0 +1,49 @@
+set,sentence,question,HA_answer,LA_answer
+1,Gianni ha visto il figlio del medico che correva la maratona,Chi correva?,il figlio,il medico
+1,Gianni vive con il figlio del medico che correva la maratona,Chi correva?,il figlio,il medicio
+2,Maria ha sentito la nonna della ragazza che gridava,Chi gridava?,la nonna,la ragazza
+2,Maria lavora con la nonna della ragazza che gridava,Chi gridava?,la nonna,la ragazza
+3,Pietro ha sentito il maestro del ragazzo che cantava,Chi cantava?,il maestro,il ragazzo
+3,Pietro si allena con il maestro del ragazzo che cantava,Chi cantava?,il maestro,il ragazzo
+4,lo scrittore guardava la zia della ragazza che saltava,Chi saltava?,la zia,la ragazza
+4,lo scrittore ha sposato la zia della ragazza che saltava,Chi saltava?,la zia,la ragazza
+5,Silvia ascoltava la figlia del poliziotto che parlava,Chi parlava?,la figlia,il poliziotto
+5,Silvia lavora per la figlia del poliziotto che parlava,Chi parlava?,la figlia,il poliziotto
+6,Paola osservava l’amico del politico che cucinava,Chi cucinava?,l'amico,il politico
+6,Paola è fidanzata con l’amico del politico che cucinava,Chi cucinava?,l'amico,il politico
+7,Mario ha sorpreso l’assistente dell’attrice che rubava,Chi rubava?,l'assistente,l'attrice
+7,Mario è affezionato all’assistente dell’attrice che rubava,Chi rubava?,l'assistente,l'attrice
+8,l’avvocato ha beccato l’autista del vicino che fumava,Chi fumava?,l’autista,il vicino
+8,l’avvocato si esercita con l’autista del vicino che fumava,Chi fumava?,l’autista,il vicino
+9,Lucia osservava il vicino del segretario che si allenava,Chi si allevana?,il vicino,il segretario
+9,Lucia è innamorata del vicino del segretario che si allenava,Chi si allevana?,il vicino,il segretario
+10,Giorgio guardava il nipote dell’infermiera che mangiava,Chi mangiava?,il nipote,l'infermiera
+10,Giorgio è imparentato col nipote dell’infermiera che mangiava,Chi mangiava?,il nipote,l'infermiera
+11,Carlo ha fotografato il collega dell’impiegato che rubava,Chi rubava?,il collega,il impiegato
+11,Carlo odia il collega dell’impiegato che rubava,Chi rubava?,il collega,il impiegato
+12,Sara ha visto l’amico del giudice che guidava,Chi guidava?,il amico,il guidice
+12,Sara convive con l’amico del giudice che guidava,Chi guidava?,il amico,il guidice
+13,Francesco immaginava l’amica dell’estetista che lavorava,Chi lavorava?,l'amica,l'estetista
+13,Francesco cena con l’amica dell’estetista che lavorava,Chi lavorava?,l'amica,l'estetista
+14,Rachele ha sognato l’amico del cugino che beveva,Chi beveva?,il amico,il cugino
+14,Rachele è sposata con l’amico del cugino che beveva,Chi beveva?,il amico,il cugino
+15,Ennio ha ritratto il fratello della donna che fumava,Chi fumava?,il fratello,la donna
+15,Ennio lavora per il fratello della donna che fumava,Chi fumava?,il fratello,la donna
+16,Filippo ha filmato l’agente del giocatore che russava,Chi russava?,l'agente,il giocatore
+16,Filippo frequenta l’agente del giocatore che russava,Chi russava?,l'agente,il giocatore
+17,Maria ha registrato il cugino dell’avvocato che parlava,Chi parlava?,il cugino,l'avvocato
+17,Maria lavora per il cugino dell’avvocato che parlava,Chi parlava?,il cugino,l'avvocato
+18,Roberto ha guardato l’amico del pizzaiolo che ballava,Chi ballava?,l'amico,il pizzaiolo
+18,Roberta ama l’amico del pizzaiolo che ballava,Chi ballava?,l'amico,il pizzaiolo
+19,Simona ha fotografato il vicino dell’infermiera che studiava,Chi studiava?,il vicino,l'infermiera
+19,Simona collabora col vicino dell’infermiera che studiava,Chi studiava?,il vicino,l'infermiera
+20,Michele guardava il fratello del manager che scalava,Chi scalava?,il fratello,il manager
+20,Michele studia col fratello del manager che scalava,Chi scalava?,il fratello,il manager
+21,Antonio ha filmato la sorella dell’amica che scriveva,Chi scriveva?,la sorella,l'amica
+21,Antonio ha sposato la sorella dell’amica che scriveva,Chi scriveva?,la sorella,l'amica
+22,Mario immaginava l’amica della collega che ballava,Chi ballava?,l'amica,la collega
+22,Mario lavora con l’amica della collega che ballava,Chi ballava?,l'amica,la collega
+23,Massimo ha visto l’insegnante dell’amica che guidava,Chi guidava?,l'insegnante,l'amica
+23,Massimo esce con l’insegnante dell’amica che guidava,Chi guidava?,l'insegnante,l'amica
+24,Anna ascoltava il figlio del vicino che cantava,Chi cantava?,il figlio,il vicino
+24,Anna studia col figlio del vicino che cantava,Chi cantava?,il figlio,il vicino

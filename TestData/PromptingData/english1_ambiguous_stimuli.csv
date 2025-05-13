@@ -1,0 +1,97 @@
+set,sentence,question,HA_answer,LA_answer
+1,Jim saw the son of the doctor that was having dinner.,Who was having dinner?,The son,The doctor
+1,The picture of the son of the doctor that was having dinner is old.,Who was having dinner?,The son,The doctor
+1,Jim shares the house with the son of the doctor that was having dinner.,Who was having dinner?,The son,The doctor
+1,The car of the son of the doctor that was having dinner is old.,Who was having dinner?,The son,The doctor
+2,Kelly heard the grandma of the girl that was screaming.,Who was screaming?,The grandma,The girl
+2,The sound of the grandma of the girl that was screaming is annoying.,Who was screaming?,The grandma,The girl
+2,Kelly works with the grandma of the girl that was screaming.,Who was screaming?,The grandma,The girl
+2,The comb of the grandma of the girl that was screaming is black.,Who was screaming?,The grandma,The girl
+3,John heard the teacher of the boy that was singing.,Who was singing?,The teacher,The boy
+3,The film of the teacher of the boy that was singing is of low quality.,Who was singing?,The teacher,The boy
+3,John runs with the teacher of the boy that was singing.,Who was singing?,The teacher,The boy
+3,The jacket of the teacher of the boy that was singing is red.,Who was singing?,The teacher,The boy
+4,The writer watched the aunt of the girl that was jumping.,Who was jumping?,The aunt,The girl
+4,The drawing of the aunt of the girl that was jumping is pretty.,Who was jumping?,The aunt,The girl
+4,The writer is married to the aunt of the girl that was jumping.,Who was jumping?,The aunt,The girl
+4,The house of the aunt of the girl that was jumping is pretty.,Who was jumping?,The aunt,The girl
+5,Mary listened to the daughter of the policeman that was talking.,Who was talking?,The daughter,The policeman
+5,The recording of the daughter of the policeman that was talking is funny.,Who was talking?,The daughter,The policeman
+5,Mary is employed by the daughter of policeman that was talking.,Who was talking?,The daughter,The policeman
+5,The dog of the daughter of the policeman that was talking is funny.,Who was talking?,The daughter,The policeman
+6,Mark observed the friend of the politician that was cooking.,Who was cooking?,The friend,The politician
+6,The scene of the friend of the politician that was cooking is long.,Who was cooking?,The friend,The politician
+6,Mark is engaged to the friend of politician that was cooking.,Who was cooking?,The friend,The politician
+6,The boat of the friend of the politician that was cooking is long.,Who was cooking?,The friend,The politician
+7,Jane caught the maid of the actress that was stealing.,Who was stealing?,The maid,The actress
+7,The sight of the maid of the actress that was stealing is horrible.,Who was stealing?,The maid,The actress
+7,Jane trains with the maid of the actress that was stealing.,Who was stealing?,The maid,The actress
+7,The scarf of the maid of the actress that was stealing is horrible.,Who was stealing?,The maid,The actress
+8,The lawyer caught the chauffeur of the neighbour that was swimming.,Who was swimming?,The chauffeur,The neighbor
+8,The video of the chauffeur of the neighbour that was swimming is boring.,Who was swimming?,The chauffeur,The neighbor
+8,The lawyer exercises with the chauffeur of neighbour that was swimming.,Who was swimming?,The chauffeur,The neighbor
+8,The dog of the chauffeur of the neighbour that was swimming is smelly.,Who was swimming?,The chauffeur,The neighbor
+9,David observed the son of the maid that was exercising.,Who was exercising?,The son,The maid
+9,The footage of the son of the maid that was exercising is missing.,Who was exercising?,The son,The maid
+9,Mary is divorced from the son of the maid that was exercising.,Who was exercising?,The son,The maid
+9,The wallet of the son of the maid that was exercising is missing.,Who was exercising?,The son,The maid
+10,Alan observed the nephew of the nurse that was eating.,Who was eating?,The nephew,The nurse
+10,The image of the nephew of the nurse that eating is amusing.,Who was eating?,The nephew,The nurse
+10,Alan relates to the nephew of the nurse that eating.,Who was eating?,The nephew,The nurse
+10,The life of the nephew of the nurse that was eating is amusing.,Who was eating?,The nephew,The nurse
+11,Peter photographed the co-worker of the butcher that was running.,Who was running?,The co-worker,The nurse
+11,The sound of the co-worker of the butcher that was running is disturbing.,Who was running?,The co-worker,The nurse
+11,Peter trains with the co-worker of the butcher that was running.,Who was running?,The co-worker,The nurse
+11,The moustache of the co-worker of the butcher that was running is disturbing.,Who was running?,The co-worker,The nurse
+12,Kate looked at the friend of the judge that was driving.,Who was driving?,The friend,The judge
+12,The recollection of the friend of the judge that was driving is fuzzy.,Who was driving?,The friend,The judge
+12,Kate is engaged to the friend of the judge that was driving.,Who was driving?,The friend,The judge
+12,The hair of the friend of the judge that was driving is fuzzy.,Who was driving?,The friend,The judge
+13,Lily imagined the friend of the flower girl that was working.,Who was working?,The friend,The flower girl
+13,The noise of the friend of the flower girl that was working is unbearable.,Who was working?,The friend,The flower girl
+13,Lily parties with the friend of the flower girl that was working.,Who was working?,The friend,The flower girl
+13,The toothache of the friend of the flower girl that was working is unbearable.,Who was working?,The friend,The flower girl
+14,Rachel dreamt of the friend of the brother that was drinking.,Who was drinking?,The friend,The brother
+14,The scene of the friend of the brother that was drinking is sad.,Who was drinking?,The friend,The brother
+14,Rachel is married to the friend of the brother that was drinking.,Who was drinking?,The friend,The brother
+14,The office of the friend of the brother that was drinking messy.,Who was drinking?,The friend,The brother
+15,David drew the grandson of the woman that was smoking.,Who was smoking?,The grandson,The woman
+15,The depiction of the grandson of the woman that was smoking is ugly.,Who was smoking?,The grandson,The woman
+15,David is employed by the grandson of woman that was smoking.,Who was smoking?,The grandson,The woman
+15,The watch of the grandson of the woman that was smoking is ugly.,Who was smoking?,The grandson,The woman
+16,Phillip filmed the agent of the player that was snoring.,Who was snoring?,The agent,The woman
+16,The sound of the agent of the player that was snoring is terrible.,Who was snoring?,The agent,The woman
+16,Phillip hangs out with the agent of the player that was snoring.,Who was snoring?,The agent,The woman
+16,The t-shirt of the agent of the player that was snoring is terrible.,Who was snoring?,The agent,The woman
+17,The fireman recorded the cousin of the lawyer that was whistling.,Who was whistling?,The cousin,The player
+17,The portrayal of the cousin of the lawyer that was whistling is lovely.,Who was whistling?,The cousin,The player
+17,The fireman is employed by the cousin of the lawyer that was whistling.,Who was whistling?,The cousin,The player
+17,The smile of the cousin of the lawyer that was whistling is lovely.,Who was whistling?,The cousin,The player
+18,Bob glanced at the friend of the shoemaker that was dancing.,Who was dancing?,The friend,The shoemaker
+18,The energy of the friend of the shoemaker that was dancing is amazing.,Who was dancing?,The friend,The shoemaker
+18,Bob is engaged to the friend of the shoemaker that was dancing.,Who was dancing?,The friend,The shoemaker
+18,The pool of the friend of the shoemaker that was dancing is amazing.,Who was dancing?,The friend,The shoemaker
+19,Sally photographed the stepson of the nurse that was studying.,Who was studying?,The stepson,The nurse
+19,The idea of the stepson of the nurse that was studying is surprising.,Who was studying?,The stepson,The nurse
+19,Sally collaborates with the stepson of the nurse that was studying.,Who was studying?,The stepson,The nurse
+19,The advice of the stepson of the nurse that was studying is surprising.,Who was studying?,The stepson,The nurse
+20,The singer watched the brother of the CEO that was bleeding.,Who was bleeding?,The brother,The CEO
+20,The memory of the brother of the CEO that was bleeding is uncomfortable.,Who was bleeding?,The brother,The CEO
+20,The singer studies with the brother of the CEO that was bleeding.,Who was bleeding?,The brother,The CEO
+20,The couch of the brother of the CEO that was bleeding is uncomfortable.,Who was bleeding?,The brother,The CEO
+21,The policeman filmed the friend of the sister that was sewing.,Who was sewing?,The friend,The sister
+21,The vision of the friend of the sister that was sewing is boring.,Who was sewing?,The friend,The sister
+21,The policeman is married to the friend of the sister that was sewing.,Who was sewing?,The friend,The sister
+21,The work of the friend of the sister that was sewing is boring.,Who was sewing?,The friend,The sister
+22,The architect imagined the sister of the colleague that was dancing.,Who was dancing?,The sister,The colleague
+22,The sight of the sister of the colleague that was dancing is extraordinary.,Who was dancing?,The sister,The colleague
+22,The architect is divorced from the sister of the colleague that was dancing.,Who was dancing?,The sister,The colleague
+22,The mansion of the sister of the colleague that was dancing is extraordinary.,Who was dancing?,The sister,The colleague
+23,David saw the teacher of the friend that was driving.,Who was driving?,The teacher,The friend
+23,The film of the teacher of the friend that was driving is disturbing.,Who was driving?,The teacher,The friend
+23,David parties with the teacher of the friend that was driving.,Who was driving?,The teacher,The friend
+23,The book of the teacher of the friend that was driving is disturbing.,Who was driving?,The teacher,The friend
+24,The neighbour listened to the son of the doorman that was singing.,Who was singing?,The son,The doorman
+24,The video of the son of the doorman that was singing is awful.,Who was singing?,The son,The doorman
+24,The neighbour attends university with the son of the doorman that was singing.,Who was singing?,The son,The doorman
+24,The car of the son of the doorman that was singing is ugly.,Who was singing?,The son,The doorman
