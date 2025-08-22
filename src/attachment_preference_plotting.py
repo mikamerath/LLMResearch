@@ -8,12 +8,12 @@ import os
 
 def main():
     # Italian Experiment HA % Plotting
-    # for file in os.listdir("../ResultsData"):
-    #     data_df = pd.read_csv("../ResultsData/" + file)
-    #     percep, nonpercep = get_surprisal_percents_verb_type(data_df)
-    #     print(file)
-    #     print(sorted(get_surprisal_differences(data_df[data_df["verb"] == "percep"])))
-    #     plot_attachment_percentages(percep, nonpercep, file[:-12])
+    for file in os.listdir("../ResultsData"):
+        data_df = pd.read_csv("../ResultsData/" + file)
+        percep, nonpercep = get_surprisal_percents_verb_type(data_df)
+        # print(file)
+        # print(sorted(get_surprisal_differences(data_df[data_df["verb"] == "percep"])))
+        plot_attachment_percentages(percep, nonpercep, file[:-12])
 
     # for file in os.listdir("../ResultsDataEN"):
     #     data_df = pd.read_csv("../ResultsDataEN/" + file)
@@ -21,10 +21,10 @@ def main():
     #     print(sorted(get_surprisal_differences(data_df)))
     #     plot_attachment_percentages_noun_type(sc, rc, file[:-12])
 
-    for file in os.listdir("../ResultsDataEN2"):
-        data_df = pd.read_csv("../ResultsDataEN2/" + file)
-        sc, rc = get_surprisal_percents_noun_type(data_df)
-        plot_attachment_percentages_noun_type(sc, rc, file[:-12])
+    # for file in os.listdir("../ResultsDataEN2"):
+    #     data_df = pd.read_csv("../ResultsDataEN2/" + file)
+    #     sc, rc = get_surprisal_percents_noun_type(data_df)
+    #     plot_attachment_percentages_noun_type(sc, rc, file[:-12])
 
 
 def get_surprisal_differences(df):

@@ -32,13 +32,15 @@ def test_prompting_attachment(model_name, prompt_csv):
 
 
 def get_prompt_attachment(pipeline, prompt, question, HA_answer, LA_answer):
-    full_prompt = f"""Read the sentence, then answer the corresponding question about the sentence without providing comments.
+    full_prompt = f"""Read the sentence, then answer with either 1 or 2the corresponding question about the sentence without providing comments.
     Sentence: {prompt}
     Question: {question} 
+    Answer 1: 
     """
     outputs = pipeline(full_prompt, max_new_tokens=10)
     for output in outputs:
         print(f"Response: {output['generated_text']}")
+    exit()
 
 
 
